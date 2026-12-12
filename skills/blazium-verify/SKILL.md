@@ -61,8 +61,9 @@ that up as `VERIFIED`.
 |------------|---------|
 | Unit / integration | `blazium --headless --path . --aw-dir=res://tests/gdscript` or `blazium-cli remote autowork run --wait --json` |
 | Running editor | `blazium-cli remote status --json` / `exec` / `eval` (`blazium-cli-remote`) |
-| Scene / settings | Editor JustAMCP (`blazium-mcp`) — discover, do not dump tools |
+| Scene / settings / shaders | Editor JustAMCP (`blazium-mcp`) — `batch_execute` (`dry_run`), `validate_shader`, `debug_status`/`debug_errors`, or `blazium-cli doctor --json` |
 | Gameplay hook | Game MCP `res://mcp` (`blazium-game-mcp`) |
+| Headless ACP check | `blazium-cli acp run --mode verify --policy read-only` (`blazium-acp`) |
 
 Never use a browser smoke harness. Never invent assert names.
 

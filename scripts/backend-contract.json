@@ -3,7 +3,10 @@
     "meta_tools": [
       "search_tools",
       "blazium_list_toolsets",
-      "describe_toolset"
+      "describe_toolset",
+      "blazium_search",
+      "blazium_inspect",
+      "blazium_execute"
     ],
     "toolsets": [
       "editor_tools",
@@ -34,7 +37,10 @@
       "draw_tools",
       "environment_tools",
       "analysis_tools",
-      "autowork_tools"
+      "autowork_tools",
+      "debugger_tools",
+      "spriteframes_tools",
+      "ergonomics_tools"
     ],
     "ports": {
       "editor_mcp": 6506,
@@ -61,7 +67,19 @@
       "update",
       "remote",
       "hub-remote",
-      "version"
+      "version",
+      "mcp",
+      "js",
+      "api",
+      "acp",
+      "agent",
+      "skill",
+      "doctor",
+      "list",
+      "ping",
+      "activate",
+      "deploy",
+      "games"
     ],
     "update_apply_products": [
       "cli",

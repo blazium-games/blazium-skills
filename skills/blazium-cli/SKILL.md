@@ -85,7 +85,29 @@ blazium-cli run D:\games\my_game
 ```
 
 Launch flags: `--crash-reporter`, `--no-crash-reporter`, `--analytics`,
-`--analytics-mode`. More verbs: [references/verbs.md](references/verbs.md).
+`--analytics-mode`, `--headless`, `--wait`, `--wait-timeout`.
+Formatting: `--format human|json|tsv|table|markdown`.
+
+Agent platform & diagnostics verbs:
+
+```text
+blazium-cli doctor --json
+blazium-cli list --format table
+blazium-cli ping --json
+blazium-cli activate <instance-id>
+blazium-cli mcp --read-only
+blazium-cli js 'return blazium.editor.state();'
+blazium-cli api search debug --format markdown
+blazium-cli acp proxy -- claude-code-acp
+blazium-cli acp run --preset claude --mode verify "Check errors"
+blazium-cli skill list --scope project --interface mcp --json
+blazium-cli skill install --agent all --scope project --interface mcp --json
+blazium-cli skill mcp-setup --agent claude --transport stdio --json
+blazium-cli skill acp-setup --ide zed --agent claude --json
+blazium-cli remote logs --follow
+```
+
+More verbs: [references/verbs.md](references/verbs.md).
 
 ## Pitfalls
 

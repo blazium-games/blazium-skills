@@ -21,7 +21,38 @@ Cursor namespace: `user-blazium-mcp`
 
 **Never dump ~380 tools.** Discover, then call. Toolset names, prompts, and
 `blazium://` URIs live in [references/toolsets.md](references/toolsets.md)
-and [references/prompts.md](references/prompts.md).
+and [references/prompts.md](references/prompts.md). Code-Mode (`blazium-cli mcp`),
+`ImageHandle` redaction, `GetDynamicTools` adapter usage, and 11-host setup live
+in [references/blazium-mcp-codemode.md](references/blazium-mcp-codemode.md).
+
+<!-- blazium:if mcp -->
+## Code-Mode MCP (Recommended 3-tool stdio surface)
+
+Run `blazium-cli mcp` to expose 3 tools (`blazium_search`, `blazium_inspect`,
+`blazium_execute`) backed by the embedded pure-Go `goja` runtime:
+
+- Works offline from cached tool schemas and connects lazily to the resolved editor.
+- Composes multi-step queries/edits in one turn via `blazium.<ns>.<method>(args)`.
+- Automatically redacts inline base64 screenshots into handles and attaches native MCP `image` blocks.
+- Supports `--read-only`, `--no-eval`, `--allow-quit`, `--allow-tool`, and `--deny-tool`.
+<!-- blazium:endif -->
+
+<!-- blazium:if cli -->
+## CLI Code-Mode & Diagnostics
+
+- `blazium-cli doctor --json` — audit editors, ACLs, project config, skill drift, and live MCP ping.
+- `blazium-cli api search <query>` / `blazium-cli api inspect <tool>` — offline or live schema discovery.
+- `blazium-cli js 'return blazium.editor.state();'` — execute Code-Mode JS directly from shell.
+- `blazium-cli skill install --agent all --interface cli` — install rendered skills across 11 coding agents.
+<!-- blazium:endif -->
+
+<!-- blazium:if direct -->
+## Direct Streamable HTTP (`:6506/mcp`)
+
+Use direct HTTP when a host lacks stdio MCP support or needs raw `blazium_*`
+tools (`debugger_tools`, `spriteframes_tools`, `ergonomics_tools`, `batch_execute`
+with `dry_run`, compile-before-write `validate_shader`/`create_shader`/`edit_shader`).
+<!-- blazium:endif -->
 
 ## When to use
 
