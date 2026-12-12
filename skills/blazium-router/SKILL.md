@@ -73,7 +73,8 @@ Keep the project's pin unless migration is requested. A requested migration load
 | `project.blazium` / settings / migrate from Godot | `blazium-project-config` |
 | Godot 4.x hop onto the 4.8 line | `blazium-version-migration` |
 | Native hot path / C library | `blazium-gdextension` |
-| Connect editor MCP, toolsets, `blazium://` resources | `blazium-mcp` |
+| Connect editor MCP, Code-Mode (`blazium-cli mcp`), toolsets, `blazium://` resources | `blazium-mcp` |
+| ACP IDE proxy (`blazium-cli acp proxy`), headless `acp run` / `agent`, JustAACP dock | `blazium-acp` |
 | `res://mcp`, game tools, `user-blazium-game` | `blazium-game-mcp` |
 | `blazium-cli remote`, eval, instance discovery | `blazium-cli-remote` |
 | Write or run Autowork tests | `blazium-autowork` |

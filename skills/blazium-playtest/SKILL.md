@@ -61,9 +61,9 @@ One regression per note. If the failure is not assertable yet, say
 - **Bundled five bugs in one assert** → one failure, one test.
 - **Skipped expected vs actual** → the fixer cannot tell what broke.
 
-## Play clock
+## Play clock & Interactive Debugger
 
-Repeat a session with `blazium_editor_play_scene` `seed`, `fixed_fps`, and `frozen`. Advance with `blazium_runtime_step` or `blazium_runtime_step_until`. Put inputs on the step. Set speed with `blazium_runtime_set_time_scale`. Read `blazium://play/clock`. Prompt: `blazium_runtime_test_loop`.
+Repeat a session with `blazium_editor_play_scene` `seed`, `fixed_fps`, and `frozen`. Advance with `blazium_runtime_step` or `blazium_runtime_step_until` (recording `process_tick_before`, `process_tick_after`, and `frames_advanced`). Put inputs on the step. Inspect live UI state (`enabled`, `disabled`, `has_focus`, `clickable`, `screen_rect`), set breakpoints (`debug_breakpoint_set`), pause/step (`debug_pause`, `debug_step`), and inspect frames (`debug_stack`, `debug_frame_vars`, `debug_errors`). Set speed with `blazium_runtime_set_time_scale`. Read `blazium://play/clock`. Prompt: `blazium_runtime_test_loop`.
 
 ## Resources
 
