@@ -1,7 +1,7 @@
 {
   "name": "blazium-growth",
   "version": "0.8.0",
-  "description": "Growth adapters: ten genre wrappers, save/dialogue/feel/a11y craft, Steam/itch/Games publish, JustAMCP performance. Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`).",
+  "description": "Growth adapters: genre wrappers, save/dialogue/feel/a11y craft, Steam/itch/Games publish, JustAMCP performance. Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`).",
   "author": {
     "name": "blazium"
   },
@@ -16,8 +16,8 @@
   ],
   "interface": {
     "displayName": "Blazium Growth",
-    "shortDescription": "Growth adapters: ten genre wrappers, save/dialogue/feel/a11y craft, Steam/itch/Games publish, JustAMCP performance. Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`).",
-    "longDescription": "Growth adapters: ten genre wrappers, save/dialogue/feel/a11y craft, Steam/itch/Games publish, JustAMCP performance. Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`).",
+    "shortDescription": "Growth adapters: genre wrappers, save/dialogue/feel/a11y craft, Steam/itch/Games publish, JustAMCP performance. Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`).",
+    "longDescription": "Growth adapters: genre wrappers, save/dialogue/feel/a11y craft, Steam/itch/Games publish, JustAMCP performance. Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`).",
     "developerName": "blazium",
     "category": "Developer Tools",
     "capabilities": [
@@ -27,7 +27,7 @@
     "websiteURL": "https://docs.blazium.app",
     "defaultPrompt": [
       "Use Blazium Growth to work on a Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`) project.",
-      "Growth adapters: ten genre wrappers, save/dialogue/feel/a11y craft, Steam/itch/Games publish, JustAMCP performance. Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)."
+      "Growth adapters: genre wrappers, save/dialogue/feel/a11y craft, Steam/itch/Games publish, JustAMCP performance. Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)."
     ]
   }
 }
