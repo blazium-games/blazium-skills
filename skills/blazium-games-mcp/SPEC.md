@@ -13,7 +13,7 @@ Cloud MCP is the UGS dashboard analog: store pages, analytics, crashes, deploy k
 
 ## What
 
-Use `https://mcp.blazium.games/mcp` tools and prompts. Never confuse with editor JustAMCP.
+Use `https://mcp.blazium.games/developer` tools and prompts. Never confuse with editor JustAMCP.
 
 **Non-goals:** Do not edit scenes. Do not invent editor tool names.
 

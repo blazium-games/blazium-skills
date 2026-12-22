@@ -15,36 +15,21 @@ classes.
 
 ## Install
 
-Grok routes on each skill's YAML `description`. It reads `SKILL.md` from a
-skills directory. Grok also auto-reads Claude Code marketplaces, plugins, and
-skills with zero extra config — so `.claude-plugin/marketplace.json` works when
-that plugin layout is present. A symlink into `./.grok/skills/` or
-`~/.grok/skills/` is the explicit path when you are not loading the Claude
-plugin.
+Register the engine catalog and inspect the available packs in Grok.
 
-From a clone of this repo:
-
-```bash
-python scripts/sync-plugin-packs.py
-python scripts/validate-plugin-packs.py
+```sh
+grok plugin marketplace add blazium-games/blazium-skills
+grok plugin marketplace list
 ```
 
-Then expose skills to Grok in **one** of these ways (pick the path your Grok
-runtime actually scans):
+From a checkout, validate and install the full engine pack directly.
 
-| Method | What to do |
-|--------|------------|
-| Project skills | Symlink or copy `skills/<name>/` into the workspace skills root Grok already lists |
-| User skills | Symlink `skills/` into `~/.grok/skills/` (or the runtime equivalent) |
-| Pack install | After `sync-plugin-packs.py`, point Grok at `plugins/blazium/skills/` for the full bundle, or a topic pack under `plugins/blazium-<pack>/skills/` |
-| Claude plugin | Leave `.claude-plugin/marketplace.json` in place — Grok reads it automatically |
+```sh
+grok plugin validate ./plugins/blazium
+grok plugin install ./plugins/blazium
+```
 
-Do not invent `.grok-plugin/marketplace.json`. If a future Grok marketplace
-lands, register the existing Claude catalog paths — do not fork the skill
-bodies.
-
-Pair with [blazium-subagents](https://github.com/blazium-games/blazium-subagents)
-and its `GROK.md` when you want a studio roster.
+The repository includes the skills themselves. Review the plugin before enabling it. Configure the local editor MCP separately if the task needs a live project.
 
 ## First session
 
@@ -89,7 +74,7 @@ result.
 | remote_control | HTTP `/v1` `:6508` | `blazium-cli-remote` |
 | Hub remote | `:39218` | `blazium-hub` |
 
-Games cloud is `https://mcp.blazium.games/mcp` (`blazium-games-mcp`).
+Games cloud is `https://mcp.blazium.games/developer` (`blazium-games-mcp`).
 `blazium://open?path=` is the OS/CLI protocol. `blazium://scene/…` is a
 JustAMCP resource. They are not the same.
 

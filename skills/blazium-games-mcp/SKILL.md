@@ -1,7 +1,7 @@
 ---
 name: blazium-games-mcp
 description: >
-  Uses the Blazium Games cloud MCP (https://mcp.blazium.games/mcp) for store
+  Uses the Blazium Games cloud MCP (https://mcp.blazium.games/developer) for store
   pages, analytics, crashes, deploy keys, and builds. Use for live-ops
   dashboard work. Never confuse with editor JustAMCP or game MCP.
 ---
@@ -16,7 +16,7 @@ Store / ops — **not scene editing**. Baseline: **Blazium 0.8.x (Godot 4.8.x fo
 |---------|---------|------|
 | Editor JustAMCP | `http://127.0.0.1:6506/mcp` | scenes / tools |
 | Game JustAMCP | `http://127.0.0.1:6507/mcp` | `res://mcp` only |
-| **Games cloud** | `https://mcp.blazium.games/mcp` | store / deploy / crashes |
+| **Games cloud** | `https://mcp.blazium.games/developer` | store / deploy / crashes |
 | remote_control | HTTP `/v1` on **6508** | `blazium-cli remote` |
 
 Code: `blazium.games/games_mcp/` (OAuth 2.1 + Streamable HTTP).

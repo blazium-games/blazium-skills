@@ -50,7 +50,7 @@ jobs:
           else
             COMPUTED="${{ steps.version.outputs.simple_version }}"
             BASE="0.8.0"
-            CDN_LATEST="$(curl -fsSL -H 'Cache-Control: no-cache' https://cdn.blazium.app/skills/skills.json | jq -r '.latest // empty' || true)"
+            CDN_LATEST="$(curl -fsSL -H 'Cache-Control: no-cache' https://cdn.blazium.online/skills/skills.json | jq -r '.latest // empty' || true)"
             NPM_LATEST="$(curl -fsSL -H 'Cache-Control: no-cache' https://registry.npmjs.org/@blazium-engine%2fskills/latest | jq -r '.version // empty' || true)"
             if [[ "$CDN_LATEST" == "null" ]]; then
               CDN_LATEST=""
@@ -74,7 +74,7 @@ jobs:
             fi
             occupied() {
               local v="$1" code
-              code="$(curl -s -o /dev/null -w '%{http_code}' -H 'Cache-Control: no-cache' "https://cdn.blazium.app/skills/${v}/skills.json" || true)"
+              code="$(curl -s -o /dev/null -w '%{http_code}' -H 'Cache-Control: no-cache' "https://cdn.blazium.online/skills/${v}/skills.json" || true)"
               if [[ "$code" == "200" ]]; then
                 return 0
               fi
@@ -103,6 +103,7 @@ jobs:
       - name: Zip Claude marketplace
         run: |
           VER="${{ needs.resolve-version.outputs.simple_version }}"
+          RELEASE_VERSION="$VER" python3 scripts/sync-plugin-packs.py
           STAGE="blazium-skills-claude-${VER}"
           mkdir -p "${STAGE}"
           cp -a skills .claude-plugin templates scripts evals README.md LICENSE GETTING-STARTED.md CONTRIBUTING.md SECURITY.md "${STAGE}/"
@@ -123,8 +124,8 @@ jobs:
           python-version: "3.12"
       - name: Zip Cursor plugins
         run: |
-          python scripts/sync-plugin-packs.py
           VER="${{ needs.resolve-version.outputs.simple_version }}"
+          RELEASE_VERSION="$VER" python3 scripts/sync-plugin-packs.py
           STAGE="blazium-skills-cursor-${VER}"
           mkdir -p "${STAGE}"
           cp -a plugins .cursor-plugin README.md LICENSE GETTING-STARTED.md CONTRIBUTING.md SECURITY.md "${STAGE}/"
@@ -145,8 +146,8 @@ jobs:
           python-version: "3.12"
       - name: Zip Codex plugins
         run: |
-          python scripts/sync-plugin-packs.py
           VER="${{ needs.resolve-version.outputs.simple_version }}"
+          RELEASE_VERSION="$VER" python3 scripts/sync-plugin-packs.py
           STAGE="blazium-skills-codex-${VER}"
           mkdir -p "${STAGE}"
           cp -a plugins .agents README.md LICENSE GETTING-STARTED.md CONTRIBUTING.md SECURITY.md "${STAGE}/"
@@ -156,8 +157,26 @@ jobs:
           name: codex
           path: blazium-skills-codex-*.zip
 
+  pack-portable:
+    needs: [validate, resolve-version]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Zip portable Agent Plugins bundle
+        env:
+          VER: ${{ needs.resolve-version.outputs.simple_version }}
+        run: |
+          set -euo pipefail
+          [[ "$VER" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || exit 1
+          RELEASE_VERSION="$VER" python3 scripts/sync-plugin-packs.py
+          (cd plugins/blazium && zip -r "../../blazium-skills-portable-$VER.zip" plugin.json skills README.md LICENSE SECURITY.md)
+      - uses: actions/upload-artifact@v7
+        with:
+          name: portable
+          path: blazium-skills-portable-*.zip
+
   publish:
-    needs: [resolve-version, pack-claude, pack-cursor, pack-codex]
+    needs: [resolve-version, pack-claude, pack-cursor, pack-codex, pack-portable]
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     permissions:
@@ -176,6 +195,10 @@ jobs:
         with:
           name: codex
           path: dist/codex
+      - uses: actions/download-artifact@v8
+        with:
+          name: portable
+          path: dist/portable
 
       - name: Require every pack and write skills.json
         id: packs
@@ -188,7 +211,7 @@ jobs:
           from pathlib import Path
           version = os.environ["VERSION"]
           hosts = {}
-          for host in ("claude", "cursor", "codex"):
+          for host in ("claude", "cursor", "codex", "portable"):
               matches = list(Path("dist") .joinpath(host).glob("*.zip"))
               if len(matches) != 1:
                   raise SystemExit(f"{host}: expected 1 zip, found {matches}")
@@ -250,6 +273,14 @@ jobs:
           space_region: ${{ secrets.DO_SPACE_REGION }}
           source: dist/codex
           out_dir: skills/${{ needs.resolve-version.outputs.simple_version }}
+      - uses: BetaHuhn/do-spaces-action@v2
+        with:
+          access_key: ${{ secrets.DO_ACCESS_KEY }}
+          secret_key: ${{ secrets.DO_SECRET_KEY }}
+          space_name: ${{ secrets.DO_SPACE_NAME }}
+          space_region: ${{ secrets.DO_SPACE_REGION }}
+          source: dist/portable
+          out_dir: skills/${{ needs.resolve-version.outputs.simple_version }}
 
       - uses: BetaHuhn/do-spaces-action@v2
         with:
@@ -308,7 +339,7 @@ jobs:
                   "version": version,
                   "os": host,
                   "arch": "pack",
-                  "file": f"https://cdn.blazium.app/skills/{version}/{meta['file']}",
+                  "file": f"https://cdn.blazium.online/skills/{version}/{meta['file']}",
                   "sig": "",
                   "sha256": meta["sha256"],
                   "size": meta["size"],
@@ -331,7 +362,7 @@ jobs:
           set -euo pipefail
           TAG="v${VER}"
           mapfile -t FILES < <(find dist -type f -name '*.zip' | sort)
-          test "${#FILES[@]}" -eq 3
+          test "${#FILES[@]}" -eq 4
           NOTES="Blazium Skills ${VER}
 
           | Host | Zip |
@@ -339,8 +370,9 @@ jobs:
           | Claude | \`blazium-skills-claude-${VER}.zip\` |
           | Cursor | \`blazium-skills-cursor-${VER}.zip\` |
           | Codex | \`blazium-skills-codex-${VER}.zip\` |
+          | Agent Plugins | \`blazium-skills-portable-${VER}.zip\` |
 
-          CDN: https://cdn.blazium.app/skills/skills.json
+          CDN: https://cdn.blazium.online/skills/skills.json
           "
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" "${FILES[@]}" --clobber

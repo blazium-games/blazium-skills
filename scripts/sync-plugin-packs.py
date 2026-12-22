@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import shutil
 import stat
 import sys
@@ -12,7 +13,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 CLAUDE = ROOT / ".claude-plugin" / "marketplace.json"
 PLUGINS = ROOT / "plugins"
-VERSION = "0.8.0"
+VERSION = os.environ.get("RELEASE_VERSION", "0.8.0")
+if not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", VERSION):
+    raise ValueError("Invalid release version")
 HOMEPAGE = "https://docs.blazium.app"
 REPOSITORY = "https://github.com/blazium-games/blazium-skills"
 LICENSE_NAME = "MIT"
@@ -99,20 +102,21 @@ def _is_reparse_point(path: Path) -> bool:
     return bool(attrs & stat.FILE_ATTRIBUTE_REPARSE_POINT)
 
 
-def link_skill(src: Path, dest: Path) -> None:
-    if dest.exists() or dest.is_symlink():
-        if _is_reparse_point(dest):
-            dest.unlink()
-        elif dest.is_dir():
-            shutil.rmtree(dest)
-        else:
-            dest.unlink()
-    dest.parent.mkdir(parents=True, exist_ok=True)
-    if os.name == "nt":
-        os.system(f'cmd /c mklink /J "{dest}" "{src}" >nul')
-        if dest.exists():
-            return
-    dest.symlink_to(src, target_is_directory=True)
+def remove_generated(dest: Path) -> None:
+    # A checkout previously synced on Windows may still have a junction to the source.
+    if dest.is_symlink():
+        dest.unlink()
+    elif _is_reparse_point(dest):
+        dest.rmdir()
+    elif dest.is_dir():
+        shutil.rmtree(dest)
+    elif dest.exists():
+        dest.unlink()
+
+
+def copy_skill(src: Path, dest: Path) -> None:
+    remove_generated(dest)
+    shutil.copytree(src, dest, ignore=shutil.ignore_patterns("__pycache__", "*.pyc", ".env", ".env.*", "*.local"))
 
 
 def write_pack_docs(pack: Path, name: str, desc: str) -> None:
@@ -121,24 +125,27 @@ def write_pack_docs(pack: Path, name: str, desc: str) -> None:
         f"# {label}\n\n{desc}\n\n"
         "Install this pack from the "
         f"[blazium-skills]({REPOSITORY}) marketplace. "
-        "The skill files are linked into `skills/` by `scripts/sync-plugin-packs.py`.\n",
-        encoding="utf-8",
+        "The skill files are copied into `skills/` by `scripts/sync-plugin-packs.py`.\n",
+        encoding="utf-8", newline="\n",
     )
     shutil.copyfile(ROOT / "SECURITY.md", pack / "SECURITY.md")
     shutil.copyfile(ROOT / "LICENSE", pack / "LICENSE")
-    (pack / ".codexignore").write_text(CODEXIGNORE, encoding="utf-8")
+    (pack / ".codexignore").write_text(CODEXIGNORE, encoding="utf-8", newline="\n")
 
 
 def write_json(path: Path, data: object) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(
         json.dumps(data, indent=2, ensure_ascii=False) + "\n",
-        encoding="utf-8",
+        encoding="utf-8", newline="\n",
     )
 
 
 def main() -> int:
     catalog = json.loads(CLAUDE.read_text(encoding="utf-8"))
+    if "RELEASE_VERSION" in os.environ:
+        catalog["version"] = VERSION
+        write_json(CLAUDE, catalog)
     owner = catalog.get("owner", {"name": "blazium"})
     cursor_plugins = []
     agents_plugins = []
@@ -206,14 +213,11 @@ def main() -> int:
             if not src.is_dir():
                 print(f"skip missing skill {src}", file=sys.stderr)
                 continue
-            link_skill(src, skills_root / dirname)
+            copy_skill(src, skills_root / dirname)
 
         for child in skills_root.iterdir():
             if child.name not in wanted:
-                if child.is_dir() and not child.is_symlink():
-                    shutil.rmtree(child)
-                else:
-                    child.unlink()
+                remove_generated(child)
 
         cursor_plugins.append(
             {

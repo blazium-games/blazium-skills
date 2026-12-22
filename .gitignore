@@ -1,5 +1,4 @@
 docs/
-plugins/*/skills/
 __pycache__/
 *.py[cod]
 # Local secrets — never commit

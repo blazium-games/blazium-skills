@@ -34,6 +34,8 @@ editor HTTP `/v1` scripting → `blazium-cli-remote`. Authoring Autowork suites
 
 ## Workflow
 
+For Claude, install the current adapter with `npm install -g @agentclientprotocol/claude-agent-acp`. Its executable is `claude-agent-acp`. Use the explicit proxy command below if an older CLI preset still looks for the retired adapter.
+
 1. **Diagnose.** Run `blazium-cli doctor --json` to verify editors, ACP preset
    binaries on PATH, skill drift, and live JustAMCP reachability.
 2. **Configure IDE (optional).** Wire an ACP IDE to `blazium-cli acp proxy`:
@@ -42,7 +44,7 @@ editor HTTP `/v1` scripting → `blazium-cli-remote`. Authoring Autowork suites
    ```
 3. **Run transparent ACP proxy (IDE → Proxy → Agent).**
    ```bash
-   blazium-cli acp proxy -- claude-code-acp
+   blazium-cli acp proxy -- claude-agent-acp
    ```
    The proxy automatically injects `blazium` (`blazium-cli mcp`) and live
    `justamcp-http` into `session/new.mcpServers`, advertises Blazium modes
