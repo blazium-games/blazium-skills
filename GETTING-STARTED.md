@@ -10,7 +10,7 @@ Same files load on Claude Code, Cursor, Codex, and Grok.
 - Official community: [Blazium Discord](https://discord.gg/sZaf9KYzDp)
 - Docs: [docs.blazium.app](https://docs.blazium.app)
 
-Pack releases: [skills.json](https://cdn.blazium.app/skills/skills.json).
+Pack releases: [skills.json](https://cdn.blazium.online/skills/skills.json).
 
 ## Install the marketplace
 
@@ -44,7 +44,7 @@ python scripts/validate-plugin-packs.py
 | remote_control | HTTP `/v1` `:6508` | `blazium-cli-remote` |
 | Hub remote | `:39218` (full `/v1` + `show_hub`) | `blazium-hub` |
 
-Games cloud is `https://mcp.blazium.games/mcp` (`blazium-games-mcp`).
+Games cloud is `https://mcp.blazium.games/developer` (`blazium-games-mcp`).
 
 Prefer Autowork, JustAMCP, or `blazium-cli --json` over unverified clicks. Get the CLI with `npx @blazium-engine/cli` and the toolchain with `npx @blazium-engine/toolchain` (Linux and Windows, x64 and ia32).
 Grok `code_execution` and screenshots are not evidence — see [GROK.md](GROK.md).

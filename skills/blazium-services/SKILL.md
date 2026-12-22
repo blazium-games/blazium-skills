@@ -25,7 +25,7 @@ installed editor. Copy only template methods (`request_login_info`,
 
 Store tokens in `user://blazium.cfg`. Never conflate this with editor
 JustAMCP (`:6506`), game MCP (`:6507`), or cloud
-`https://mcp.blazium.games/mcp`.
+`https://mcp.blazium.games/developer`.
 
 ## When to use
 

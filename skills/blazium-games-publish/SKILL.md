@@ -20,7 +20,7 @@ First-party store checklist — not JustAMCP. Baseline: **Blazium 0.8.x
 **Version drift:** inspect `config_version` / `features` in `project.blazium`
 (or `project.godot`). Keep `blazium_4.8`-safe APIs unless the user asks to migrate.
 
-Tools live on `https://mcp.blazium.games/mcp`. Full tool list:
+Tools live on `https://mcp.blazium.games/developer`. Full tool list:
 `blazium-games-mcp`. This skill is the **ship a page** order.
 
 ## When to use

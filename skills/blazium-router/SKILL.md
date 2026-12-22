@@ -39,7 +39,7 @@ Never conflate these four surfaces:
 |---------|---------|------|
 | Editor JustAMCP | `http://127.0.0.1:6506/mcp` | MCP catalog |
 | Game JustAMCP | `http://127.0.0.1:6507/mcp` | `res://mcp` tools only |
-| Games cloud | `https://mcp.blazium.games/mcp` | store / deploy / crashes |
+| Games cloud | `https://mcp.blazium.games/developer` | store / deploy / crashes |
 | remote_control | HTTP `/v1` on **6508** | `blazium-cli remote` — not MCP |
 
 `blazium://open?path=…` is the OS/CLI protocol. `blazium://scene/…` is a

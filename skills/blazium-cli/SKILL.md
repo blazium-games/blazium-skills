@@ -98,7 +98,7 @@ blazium-cli activate <instance-id>
 blazium-cli mcp --read-only
 blazium-cli js 'return blazium.editor.state();'
 blazium-cli api search debug --format markdown
-blazium-cli acp proxy -- claude-code-acp
+blazium-cli acp proxy -- claude-agent-acp
 blazium-cli acp run --preset claude --mode verify "Check errors"
 blazium-cli skill list --scope project --interface mcp --json
 blazium-cli skill install --agent all --scope project --interface mcp --json

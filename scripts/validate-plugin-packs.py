@@ -62,6 +62,13 @@ def main() -> int:
             f"Codex plugin count {len(codex_plugins)} != Claude {len(claude_plugins)}"
         )
 
+    all_skills = {path.parent.name for path in (ROOT / "skills").glob("*/SKILL.md")}
+    bundle = {skill_dirname(item) for plugin in claude_plugins if plugin.get("name") == "blazium"
+              for item in plugin.get("skills", [])}
+    topics = {skill_dirname(item) for plugin in claude_plugins if plugin.get("name") != "blazium"
+              for item in plugin.get("skills", [])}
+    if all_skills != bundle or topics != bundle:
+        errors.append("The blazium bundle and topic packs must include every active skill")
     for plugin in claude_plugins:
         name = plugin.get("name", "")
         for rel in plugin.get("skills") or []:
@@ -88,6 +95,8 @@ def main() -> int:
             errors.append(f"pack {name} missing skills/ (run scripts/sync-plugin-packs.py)")
         else:
             present = {child.name for child in skills_root.iterdir()}
+            if present != set(wanted):
+                errors.append(f"pack {name} must contain exactly the declared skills")
             for dirname in wanted:
                 if dirname not in present:
                     errors.append(
@@ -96,6 +105,16 @@ def main() -> int:
                     continue
                 if not (skills_root / dirname / "SKILL.md").is_file():
                     errors.append(f"pack {name} skills/{dirname} has no SKILL.md")
+                if (skills_root / dirname).is_symlink():
+                    errors.append(f"pack {name}: skills/{dirname} must be a portable copy")
+                source = ROOT / "skills" / dirname
+                for item in source.rglob("*"):
+                    if not item.is_file() or any(part.startswith(".env") or part.endswith((".local", ".pyc")) or
+                                                 part == "__pycache__" for part in item.relative_to(source).parts):
+                        continue
+                    target = skills_root / dirname / item.relative_to(source)
+                    if not target.is_file() or target.read_bytes() != item.read_bytes():
+                        errors.append(f"pack {name}: stale {item.relative_to(ROOT)}")
 
     for entry in cursor_plugins:
         extra = set(entry) - CURSOR_ENTRY_KEYS

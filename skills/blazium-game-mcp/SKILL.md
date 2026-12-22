@@ -15,8 +15,8 @@ The game host (`user-blazium-game`) exposes **only** tools registered from
 
 Baseline: **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**.
 
-Default URL: `http://127.0.0.1:6507/mcp`  
-Server name: `blazium-game`  
+Default URL: `http://127.0.0.1:6507/mcp`\
+Server name: `blazium-game`\
 Dir: `blazium/justamcp/project_mcp_dir` (default `res://mcp`)
 
 The engine instantiates `register.gd` / `register.luau`, then calls `register()`

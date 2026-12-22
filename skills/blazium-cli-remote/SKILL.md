@@ -12,8 +12,8 @@ description: >
 
 Baseline: **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**.
 
-Engine: `blazium/modules/remote_control/`  
-CLI: `blazium-cli/remote/`  
+Engine: `blazium/modules/remote_control/`\
+CLI: `blazium-cli/remote/`\
 Default port: **6508** (game MCP stays **6507**)
 
 Command catalog: [references/verbs.md](references/verbs.md).

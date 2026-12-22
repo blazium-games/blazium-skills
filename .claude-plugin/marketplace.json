@@ -15,6 +15,7 @@
       "skills": [
         "./skills/blazium-router",
         "./skills/blazium-mcp",
+        "./skills/blazium-visual-proof",
         "./skills/blazium-acp",
         "./skills/blazium-game-mcp",
         "./skills/blazium-cli-remote",
@@ -184,6 +185,7 @@
       "skills": [
         "./skills/blazium-router",
         "./skills/blazium-mcp",
+        "./skills/blazium-visual-proof",
         "./skills/blazium-acp",
         "./skills/blazium-game-mcp",
         "./skills/blazium-cli-remote",

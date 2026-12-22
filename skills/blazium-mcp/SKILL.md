@@ -15,8 +15,8 @@ description: >
 Connect and discover the **editor** JustAMCP catalog. Baseline: **Blazium 0.8.x
 (Godot 4.8.x fork, branch `blazium_4.8`)**.
 
-Server: Streamable HTTP `POST http://127.0.0.1:6506/mcp`  
-Name: `blazium-mcp-server`  
+Server: Streamable HTTP `POST http://127.0.0.1:6506/mcp`\
+Name: `blazium-mcp-server`\
 Cursor namespace: `user-blazium-mcp`
 
 **Never dump ~380 tools.** Discover, then call. Toolset names, prompts, and

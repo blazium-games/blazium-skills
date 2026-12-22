@@ -31,7 +31,7 @@ Without this skill every other spec is optional noise.
 ## Sources
 
 - `project.blazium`
-- Editor JustAMCP `:6506`, game JustAMCP `:6507`, remote_control `:6508`, cloud `https://mcp.blazium.games/mcp`
+- Editor JustAMCP `:6506`, game JustAMCP `:6507`, remote_control `:6508`, cloud `https://mcp.blazium.games/developer`
 
 ## Limits
 

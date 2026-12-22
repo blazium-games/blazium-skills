@@ -15,7 +15,7 @@
 
 Blazium Skills teaches AI coding assistants how to work with the Blazium engine. A skill is a short, tested guide that an assistant reads before it acts. It covers what to do, which commands and APIs to use, and when to use a different skill instead. With them, **Claude Code, Cursor, Codex and Grok** write GDScript, drive the editor through its MCP server, run Autowork tests, export, and publish using the APIs that actually exist on `blazium_4.8`, instead of guessing from older Godot docs.
 
-There are **113 skills in 7 topic packs**, plus a `blazium` bundle that has them all. A router skill picks the few a task needs, so your assistant doesn't load all of them. Baseline: **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**. MIT licensed.
+There are **114 skills in 7 topic packs**, plus a `blazium` bundle that has them all. A router skill picks the few a task needs, so your assistant doesn't load all of them. Baseline: **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**. MIT licensed.
 
 <p align="center">
   <img src="media/skills-tour.gif" alt="Validating the packs, running the trigger evals and reading the router skill" width="100%">
@@ -38,14 +38,14 @@ Want a whole team instead of a single assistant? [Blazium Subagents](https://git
 
 | Pack | Plugin ID | Skills | What it covers |
 |------|-----------|-------:|----------------|
-| Infra | `blazium-infra` | 10 | Router, editor MCP, Autowork, verification, ACP, new projects |
+| Infra | `blazium-infra` | 11 | Router, editor MCP, Autowork, verification, ACP, new projects |
 | Engine | `blazium-engine` | 25 | GDScript, Luau, C#, scenes, 2D and 3D, physics, UI, animation, shaders, input, networking |
 | Live ops | `blazium-live-ops` | 11 | Login, JWT, lobbies, Steam, Discord, ENet and WebRTC, RCON, Blazium Games MCP, crash analytics |
 | Ship | `blazium-ship` | 13 | Export (desktop, mobile, web, retro), CI, CLI, Hub, crash reporter, release checklist |
 | Content | `blazium-content` | 8 | Asset tags, semantic search, SQLite, GOAP, behavior trees, add-ons, script templates |
 | Modules | `blazium-modules` | 9 | `.env`/INI, CSV, in-game HTTP server, Socket.IO, streaming, Xbox, multi-user editor, GIF |
 | Growth | `blazium-growth` | 37 | 24 genre guides, saves, dialogue, game feel, accessibility, balance, Steam/itch/Blazium Games publishing, performance |
-| Bundle | `blazium` | 113 | All of the above |
+| Bundle | `blazium` | 114 | All of the above |
 
 ## Install
 
@@ -68,7 +68,7 @@ codex plugin marketplace add blazium-games/blazium-skills
 
 Then open the Plugins Directory and pick **Blazium Skills**.
 
-**Grok** reads the Claude marketplace. See [GROK.md](GROK.md).
+**Grok** supports `grok plugin marketplace add blazium-games/blazium-skills`. See [GROK.md](GROK.md).
 
 **npm**, to vendor the skills into a repo or your own tooling:
 
@@ -82,7 +82,7 @@ npm install --save-dev @blazium-engine/skills
 | Cursor | `.cursor-plugin/marketplace.json` |
 | Codex | `.agents/plugins/marketplace.json` (`source.path` is relative to the repo root) |
 
-Zip packs for each host are on the CDN: [skills.json](https://cdn.blazium.app/skills/skills.json). Skill packs have their own version number, separate from the 0.8.x engine baseline.
+Zip packs for each host are on the CDN: [skills.json](https://cdn.blazium.online/skills/skills.json). Skill packs have their own version number, separate from the 0.8.x engine baseline.
 
 ## Every skill
 
@@ -239,7 +239,7 @@ Each link opens the skill's `SKILL.md`; **ref** opens its `SPEC.md`.
 
 ## For contributors
 
-After cloning, build the per-pack folders (`plugins/<pack>/skills/` are generated links and are gitignored):
+Each pack includes a portable copy of its skills so a GitHub installation works immediately. To update the catalog, edit the source skills, regenerate the folders and commit the refreshed copies.
 
 ```bash
 python scripts/sync-plugin-packs.py
@@ -277,8 +277,8 @@ To add a skill, start from [templates/SKILL.template.md](templates/SKILL.templat
 | [Hub](https://github.com/blazium-games/blazium-hub) | Desktop companion; installers bundle the CLI. Engine builds track `blazium_4.8`. | Linux and Windows, x86_64 and x86_32. |
 | [Crash reporter](https://github.com/blazium-games/blazium_crash_reporter) | Sidecar UI for engine and Hub crash reports. Engine builds track `blazium_4.8`. | Linux and Windows, x86_64 and x86_32. Catalog: [crash_reporter.json](https://cdn.blazium.app/crash_reporter/crash_reporter.json) |
 | [Toolchain](https://github.com/blazium-games/blazium-toolchain) | PS1, PS2, N64, and Interactive DVD. `ps3` and `ps4` are reserved and do not ship. | Linux and Windows, x86_64 and x86_32. Catalog: [toolchain.json](https://cdn.blazium.app/toolchain/toolchain.json) |
-| [Skills](https://github.com/blazium-games/blazium-skills) | Agent skill packs for Claude, Cursor, Codex, and Grok. Own semver, separate from the 0.8.x API baseline. | Catalog: [skills.json](https://cdn.blazium.app/skills/skills.json) |
-| [Subagents](https://github.com/blazium-games/blazium-subagents) | Studio roster that loads those skills. Own semver. | Catalog: [subagents.json](https://cdn.blazium.app/subagents/subagents.json) |
+| [Skills](https://github.com/blazium-games/blazium-skills) | Agent skill packs for Claude, Cursor, Codex, and Grok. Own semver, separate from the 0.8.x API baseline. | Catalog: [skills.json](https://cdn.blazium.online/skills/skills.json) |
+| [Subagents](https://github.com/blazium-games/blazium-subagents) | Studio roster that loads those skills. Own semver. | Catalog: [subagents.json](https://cdn.blazium.online/subagents/subagents.json) |
 | [Blazium Games](https://blazium.games) | Separate store. Upload with chauffeur, not with these tools. | Site [blazium.games](https://blazium.games), docs [docs.blazium.games](https://docs.blazium.games). |
 
 How this engine differs from Godot, Redot, Unity, and Unreal is in the [engine README](https://github.com/blazium-games/blazium).
