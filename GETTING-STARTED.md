@@ -3,6 +3,8 @@
 Agent skills for **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**. GDScript-first.
 Same files load on Claude Code, Cursor, Codex, and Grok.
 
+Use [Blazium Engine connectors](https://blazium.app/connectors) to configure your local editor and test a read-only request. Store pages and purchases use [Blazium Games connectors](https://docs.blazium.games/docs/connectors) with separate account permissions.
+
 ## Community
 
 - Official website: [https://blazium.app/](https://blazium.app/)
