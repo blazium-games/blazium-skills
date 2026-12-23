@@ -1,0 +1,17 @@
+{
+  "name": "blazium-ship",
+  "version": "0.8.0",
+  "description": "Export and toolchain: desktop/mobile/web export, GPL retro sidecar, specialty targets, GitHub Actions, CI watch, CLI, Hub, Crash Reporter, ColdStorage. For Blazium Engine 0.8.x, Blazium's own free, open-source, MIT-licensed game engine.",
+  "author": {
+    "name": "blazium"
+  },
+  "homepage": "https://docs.blazium.app",
+  "repository": "https://github.com/blazium-games/blazium-skills",
+  "license": "MIT",
+  "keywords": [
+    "blazium",
+    "godot",
+    "gamedev",
+    "ship"
+  ]
+}

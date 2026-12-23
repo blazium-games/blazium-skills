@@ -1,4 +1,4 @@
-"""Generate Cursor/Codex plugin folders from .claude-plugin/marketplace.json."""
+"""Generate Claude/Cursor/Codex plugin folders from .claude-plugin/marketplace.json."""
 
 from __future__ import annotations
 
@@ -174,6 +174,19 @@ def main() -> int:
                 "license": LICENSE_NAME,
                 "keywords": tags,
                 "extensions": {"com.openai": {"interface": interface}},
+            },
+        )
+        write_json(
+            pack / ".claude-plugin" / "plugin.json",
+            {
+                "name": name,
+                "version": VERSION,
+                "description": desc,
+                "author": author,
+                "homepage": HOMEPAGE,
+                "repository": REPOSITORY,
+                "license": LICENSE_NAME,
+                "keywords": tags,
             },
         )
         write_json(

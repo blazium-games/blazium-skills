@@ -47,4 +47,7 @@ marketplace schema.
 | Codex | `.agents/plugins/marketplace.json` |
 | Grok | `skills/*/SKILL.md` + [GROK.md](GROK.md) |
 
+Sync also writes each pack's `.claude-plugin/plugin.json`, so a folder under
+`plugins/` can be submitted to Claude's plugin directory on its own.
+
 Official docs links: `https://docs.blazium.app` or `https://cdn.blazium.app` only.

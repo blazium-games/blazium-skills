@@ -1,0 +1,17 @@
+{
+  "name": "blazium-content",
+  "version": "0.8.0",
+  "description": "Content intelligence: asset tags, semantic search, SQLite, GOAP, addons, official GDScript templates. For Blazium Engine 0.8.x, Blazium's own free, open-source, MIT-licensed game engine.",
+  "author": {
+    "name": "blazium"
+  },
+  "homepage": "https://docs.blazium.app",
+  "repository": "https://github.com/blazium-games/blazium-skills",
+  "license": "MIT",
+  "keywords": [
+    "blazium",
+    "godot",
+    "gamedev",
+    "content"
+  ]
+}
