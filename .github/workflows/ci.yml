@@ -5,11 +5,16 @@ on:
     branches: [main]
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
@@ -28,5 +33,5 @@ jobs:
           ln -s "$RUNNER_TEMP/clients/antigravity" "$RUNNER_TEMP/clients/agy"
           echo "$RUNNER_TEMP/clients" >> "$GITHUB_PATH"
           echo "$RUNNER_TEMP/clients/node_modules/.bin" >> "$GITHUB_PATH"
-      - name: Install full pack with clean Claude Code and Antigravity profiles
+      - name: Check local Claude Code and Antigravity installs for the bundle and Engine topic
         run: python scripts/check_clients.py
