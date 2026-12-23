@@ -16,7 +16,7 @@ metadata:
 # Blazium genre: card game
 
 Thin adapter — not a card engine. Baseline: **Blazium 0.8.x (Godot 4.8.x
-fork)**. Inspect `config_version` / `features`; keep `blazium_4.8`-safe APIs unless
+APIs)**. Inspect `config_version` / `features`; keep `blazium_4.8`-safe APIs unless
 the user asks to migrate.
 
 Do not fork a studio-clone skill pack. Compose pins; implement one pin per

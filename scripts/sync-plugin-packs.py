@@ -68,7 +68,7 @@ def keywords_for(plugin_name: str) -> list[str]:
 def default_prompts(plugin_name: str, desc: str) -> list[str]:
     label = display_name(plugin_name)
     return [
-        f"Use {label} to work on a Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`) project.",
+        f"Use {label} to work on a Blazium 0.8.x project.",
         desc,
     ]
 

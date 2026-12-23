@@ -15,7 +15,7 @@ metadata:
 
 # Blazium Services
 
-Login → JWT. Baseline: **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**.
+Login → JWT. Baseline: **Blazium 0.8.x (Godot 4.8.x APIs, branch `blazium_4.8`)**.
 Encode/decode/validate → `blazium-jwt`.
 
 **Nightly caveat:** `LoginClient` / `LobbyClient` / `MasterServerClient` are

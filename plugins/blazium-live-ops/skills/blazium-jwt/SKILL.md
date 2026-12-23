@@ -15,7 +15,7 @@ metadata:
 
 # Blazium JWT
 
-In-engine JWT tools. Baseline: **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**.
+In-engine JWT tools. Baseline: **Blazium 0.8.x (Godot 4.8.x APIs, branch `blazium_4.8`)**.
 Module: `blazium/modules/jwttool/` — `JWT`, `JWTBuilder`, `DecodedJWT`.
 
 Login / Discord OAuth / Steam ticket exchange → `blazium-services`.

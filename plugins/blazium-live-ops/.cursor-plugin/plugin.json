@@ -2,7 +2,7 @@
   "name": "blazium-live-ops",
   "displayName": "Blazium Live Ops",
   "version": "0.8.0",
-  "description": "Identity and live services: login, JWT, lobby, Steam/Discord, ENet-WebRTC, dedicated ENet, RCON, Games cloud MCP, crash analytics. Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`).",
+  "description": "Identity and live services: login, JWT, lobby, Steam/Discord, ENet-WebRTC, dedicated ENet, RCON, Games cloud MCP, crash analytics. For Blazium Engine 0.8.x, Blazium's own free, open-source, MIT-licensed game engine.",
   "author": {
     "name": "blazium"
   },

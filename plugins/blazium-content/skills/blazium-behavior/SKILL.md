@@ -8,7 +8,7 @@ description: >
 
 # Blazium behavior
 
-Tick-based decisions in GDScript. Baseline: **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**.
+Tick-based decisions in GDScript. Baseline: **Blazium 0.8.x (Godot 4.8.x APIs, branch `blazium_4.8`)**.
 
 There is no built-in behavior-tree class. A tree is `Node` children with
 `tick(actor, blackboard) -> int`. Status: `0` failure, `1` running, `2` success.

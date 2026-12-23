@@ -14,7 +14,7 @@ metadata:
 
 # Blazium GDExtension
 
-Baseline: **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**.
+Baseline: **Blazium 0.8.x (Godot 4.8.x APIs, branch `blazium_4.8`)**.
 
 Use godot-cpp against the installed 4.8 editor. Do not rebuild the engine.
 

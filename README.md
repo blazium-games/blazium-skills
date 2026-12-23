@@ -13,9 +13,9 @@
 
 # Blazium Skills
 
-Blazium Skills teaches AI coding assistants how to work with the Blazium engine. A skill is a short, tested guide that an assistant reads before it acts. It covers what to do, which commands and APIs to use, and when to use a different skill instead. With them, **Claude Code, Cursor, Codex and Grok** write GDScript, drive the editor through its MCP server, run Autowork tests, export, and publish using the APIs that actually exist on `blazium_4.8`, instead of guessing from older Godot docs.
+Blazium Skills teaches AI coding assistants how to work with Blazium Engine, Blazium's own free, open-source, MIT-licensed game engine. A skill is a short, tested guide that an assistant reads before it acts. It covers what to do, which commands and APIs to use, and when to use a different skill instead. With them, **Claude Code, Cursor, Codex and Grok** write GDScript, drive the editor through its MCP server, run Autowork tests, export, and publish using the APIs that actually exist on `blazium_4.8`, instead of guessing from older Godot docs.
 
-There are **114 skills in 7 topic packs**, plus a `blazium` bundle that has them all. A router skill picks the few a task needs, so your assistant doesn't load all of them. Baseline: **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**. MIT licensed.
+There are **114 skills in 7 topic packs**, plus a `blazium` bundle that has them all. A router skill picks the few a task needs, so your assistant doesn't load all of them. Baseline: **Blazium 0.8.x (branch `blazium_4.8`)**. MIT licensed.
 
 <p align="center">
   <img src="media/skills-tour.gif" alt="Validating the packs, running the trigger evals and reading the router skill" width="100%">
@@ -268,7 +268,7 @@ To add a skill, start from [templates/SKILL.template.md](templates/SKILL.templat
 
 ### Blazium Engine
 
-[Blazium Engine](https://blazium.app) is the free MIT game engine. The editor and the tools in the table below belong to it. `blazium-cli` installs editors, manages projects, remote-controls a running editor, and deploys to Steam and itch.io. Two lines ship: `blazium-dev` is the Godot 4.3+ line, and `blazium_4.8` is the Godot 4.8+ line. Hub, the crash reporter, skills, and subagents track `blazium_4.8`.
+[Blazium Engine](https://blazium.app) is Blazium's own free, open-source, MIT-licensed game engine. The editor and the tools in the table below belong to it. `blazium-cli` installs editors, manages projects, remote-controls a running editor, and deploys to Steam and itch.io. Two lines ship: `blazium-dev` (Godot 4.3+ APIs) and `blazium_4.8` (Godot 4.8+ APIs). Hub, the crash reporter, skills, and subagents track `blazium_4.8`.
 
 ### Blazium Games
 
@@ -285,7 +285,7 @@ To add a skill, start from [templates/SKILL.template.md](templates/SKILL.templat
 
 | Product | Role | Release |
 |---------|------|---------|
-| [Engine](https://github.com/blazium-games/blazium) | The editor. Two lines: `blazium-dev` (Godot 4.3+) and `blazium_4.8` (Godot 4.8+). Hub, crash reporter, skills, and subagents track `blazium_4.8`. | [blazium.app/download](https://blazium.app/download) |
+| [Engine](https://github.com/blazium-games/blazium) | The editor. Two lines: `blazium-dev` (Godot 4.3+ APIs) and `blazium_4.8` (Godot 4.8+ APIs). Hub, crash reporter, skills, and subagents track `blazium_4.8`. | [blazium.app/download](https://blazium.app/download) |
 | [CLI](https://github.com/blazium-games/blazium-cli) | Install editors, projects, remote control, Steam and itch.io deploy. Not the Games uploader. | Linux and Windows, x86_64 and x86_32. Catalog: [cli.json](https://cdn.blazium.app/cli/cli.json) |
 | [Starters](https://github.com/blazium-games/blazium-templates) | Project starters the CLI and Hub can download. Each catalog entry includes the GitHub URL for a clone. Export templates stay on `blazium-cli templates`. | Catalog: [starters.json](https://cdn.blazium.app/starters/starters.json) |
 | [Hub](https://github.com/blazium-games/blazium-hub) | Desktop companion; installers bundle the CLI. Engine builds track `blazium_4.8`. | Linux and Windows, x86_64 and x86_32. |

@@ -9,7 +9,7 @@ description: >
 
 # Blazium ENet over WebRTC
 
-Transport for lobby NAT traversal. Baseline: **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**.
+Transport for lobby NAT traversal. Baseline: **Blazium 0.8.x (Godot 4.8.x APIs, branch `blazium_4.8`)**.
 
 **Not in the default editor.** `blazium/modules/games_enet_webrtc/` uses
 **custom SCons** and is **not** in default `modules_enabled.gen.h`. Verify

@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "blazium",
   "version": "0.8.0",
-  "description": "Full bundle: router, MCP, Autowork, engine, live-ops, export/toolchain, content-intelligence, extra-module, and growth-adapter skills. Baseline Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`).",
+  "description": "Full bundle: router, MCP, Autowork, engine, live-ops, export/toolchain, content-intelligence, extra-module, and growth-adapter skills. For Blazium Engine 0.8.x, Blazium's own free, open-source, MIT-licensed game engine.",
   "author": {
     "name": "blazium"
   },
@@ -19,8 +19,8 @@
     "com.openai": {
       "interface": {
         "displayName": "Blazium",
-        "shortDescription": "Full bundle: router, MCP, Autowork, engine, live-ops, export/toolchain, content-intelligence, extra-module, and growth-adapter skills. Baseline Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`).",
-        "longDescription": "Full bundle: router, MCP, Autowork, engine, live-ops, export/toolchain, content-intelligence, extra-module, and growth-adapter skills. Baseline Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`).",
+        "shortDescription": "Full bundle: router, MCP, Autowork, engine, live-ops, export/toolchain, content-intelligence, extra-module, and growth-adapter skills. For Blazium Engine 0.8.x, Blazium's own free, open-source, MIT-licensed game engine.",
+        "longDescription": "Full bundle: router, MCP, Autowork, engine, live-ops, export/toolchain, content-intelligence, extra-module, and growth-adapter skills. For Blazium Engine 0.8.x, Blazium's own free, open-source, MIT-licensed game engine.",
         "developerName": "blazium",
         "category": "Developer Tools",
         "capabilities": [
@@ -29,8 +29,8 @@
         ],
         "websiteURL": "https://docs.blazium.app",
         "defaultPrompt": [
-          "Use Blazium to work on a Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`) project.",
-          "Full bundle: router, MCP, Autowork, engine, live-ops, export/toolchain, content-intelligence, extra-module, and growth-adapter skills. Baseline Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)."
+          "Use Blazium to work on a Blazium 0.8.x project.",
+          "Full bundle: router, MCP, Autowork, engine, live-ops, export/toolchain, content-intelligence, extra-module, and growth-adapter skills. For Blazium Engine 0.8.x, Blazium's own free, open-source, MIT-licensed game engine."
         ]
       }
     }

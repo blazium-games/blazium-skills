@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "blazium-engine",
   "version": "0.8.0",
-  "description": "Engine skills: languages, scenes, 2D/physics, presentation, resources, localization, and multiplayer core. Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`).",
+  "description": "Engine skills: languages, scenes, 2D/physics, presentation, resources, localization, and multiplayer core. For Blazium Engine 0.8.x, Blazium's own free, open-source, MIT-licensed game engine.",
   "author": {
     "name": "blazium"
   },
@@ -19,8 +19,8 @@
     "com.openai": {
       "interface": {
         "displayName": "Blazium Engine",
-        "shortDescription": "Engine skills: languages, scenes, 2D/physics, presentation, resources, localization, and multiplayer core. Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`).",
-        "longDescription": "Engine skills: languages, scenes, 2D/physics, presentation, resources, localization, and multiplayer core. Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`).",
+        "shortDescription": "Engine skills: languages, scenes, 2D/physics, presentation, resources, localization, and multiplayer core. For Blazium Engine 0.8.x, Blazium's own free, open-source, MIT-licensed game engine.",
+        "longDescription": "Engine skills: languages, scenes, 2D/physics, presentation, resources, localization, and multiplayer core. For Blazium Engine 0.8.x, Blazium's own free, open-source, MIT-licensed game engine.",
         "developerName": "blazium",
         "category": "Developer Tools",
         "capabilities": [
@@ -29,8 +29,8 @@
         ],
         "websiteURL": "https://docs.blazium.app",
         "defaultPrompt": [
-          "Use Blazium Engine to work on a Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`) project.",
-          "Engine skills: languages, scenes, 2D/physics, presentation, resources, localization, and multiplayer core. Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)."
+          "Use Blazium Engine to work on a Blazium 0.8.x project.",
+          "Engine skills: languages, scenes, 2D/physics, presentation, resources, localization, and multiplayer core. For Blazium Engine 0.8.x, Blazium's own free, open-source, MIT-licensed game engine."
         ]
       }
     }

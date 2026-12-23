@@ -9,7 +9,7 @@ description: >
 # Blazium HTTPServer
 
 In-game REST + SSE — not editor MCP. Baseline: **Blazium 0.8.x (Godot 4.8.x
-fork)**.
+APIs)**.
 
 **Version drift:** inspect `config_version` / `features` in `project.blazium`
 (or `project.godot`). Keep `blazium_4.8`-safe APIs unless the user asks to migrate.

@@ -9,7 +9,7 @@ description: >
 # Blazium Hub
 
 Desktop Hub for editors and projects. Baseline: **Blazium 0.8.x
-(Godot 4.8.x fork, branch `blazium_4.8`)**.
+(Godot 4.8.x APIs, branch `blazium_4.8`)**.
 
 **Hub ≠ Services.** No lobby buttons, no JWT login, no store dashboard.
 Hub does **not** install editors; it shells `blazium-cli --json`.

@@ -16,7 +16,7 @@ metadata:
 
 # Blazium UI
 
-Control nodes — not UITK/uGUI/IMGUI. Baseline: **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**.
+Control nodes — not UITK/uGUI/IMGUI. Baseline: **Blazium 0.8.x (Godot 4.8.x APIs, branch `blazium_4.8`)**.
 JustAMCP: `theme_tools` (`create_theme`, `set_control_theme_color`,
 `setup_control`), prompt `blazium_ui_scaffolder`.
 

@@ -5,7 +5,7 @@ pack: modules
 
 # blazium-town-sdk
 
-Engine baseline: **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**. Use APIs that exist on `blazium_4.8`.
+Engine baseline: **Blazium 0.8.x (Godot 4.8.x APIs, branch `blazium_4.8`)**. Use APIs that exist on `blazium_4.8`.
 
 ## Why
 

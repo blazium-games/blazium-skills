@@ -16,7 +16,7 @@ metadata:
 
 # Blazium 2D movement
 
-`CharacterBody2D` + `move_and_slide()` on **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**.
+`CharacterBody2D` + `move_and_slide()` on **Blazium 0.8.x (Godot 4.8.x APIs, branch `blazium_4.8`)**.
 Do not invent Unity `Rigidbody2D` APIs. Do not apply calls that are not on `blazium_4.8`.
 
 **Version drift:** inspect `config_version` / `features` in `project.blazium`

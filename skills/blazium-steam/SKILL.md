@@ -15,7 +15,7 @@ metadata:
 # Blazium Steam
 
 Native Steamworks (`blazium/modules/steam/` class `Steam`). **Not GodotSteam.**
-Baseline: **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**.
+Baseline: **Blazium 0.8.x (Godot 4.8.x APIs, branch `blazium_4.8`)**.
 
 **Nightly caveat:** `LoginClient` methods that wrap Steam tickets live in
 script templates and https://docs.blazium.app — not as C++/xml class docs

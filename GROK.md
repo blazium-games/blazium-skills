@@ -3,7 +3,7 @@
 How Grok should load and use this catalog. Same files as Claude, Cursor, and
 Codex. No invented marketplace schema.
 
-Baseline: **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**. GDScript-first. Do not apply
+Baseline: **Blazium 0.8.x (branch `blazium_4.8`)**. GDScript-first. Do not apply
 non-`blazium_4.8` APIs. Do not invent JustAMCP tools, `blazium-cli` verbs, or
 classes.
 

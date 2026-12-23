@@ -4,7 +4,7 @@
     "name": "blazium"
   },
   "metadata": {
-    "description": "Blazium engine agent skills: infrastructure, engine, live services, export/toolchain, content intelligence, extra modules, and growth adapters. Baseline Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`).",
+    "description": "Blazium engine agent skills: infrastructure, engine, live services, export/toolchain, content intelligence, extra modules, and growth adapters. For Blazium Engine 0.8.x, Blazium's own free, open-source, MIT-licensed game engine.",
     "version": "0.8.0"
   },
   "plugins": [
@@ -16,37 +16,37 @@
     {
       "name": "blazium-engine",
       "source": "./plugins/blazium-engine",
-      "description": "Engine skills: languages, scenes, 2D/physics, presentation, resources, localization, and multiplayer core. Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)."
+      "description": "Engine skills: languages, scenes, 2D/physics, presentation, resources, localization, and multiplayer core. For Blazium Engine 0.8.x, Blazium's own free, open-source, MIT-licensed game engine."
     },
     {
       "name": "blazium-live-ops",
       "source": "./plugins/blazium-live-ops",
-      "description": "Identity and live services: login, JWT, lobby, Steam/Discord, ENet-WebRTC, dedicated ENet, RCON, Games cloud MCP, crash analytics. Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)."
+      "description": "Identity and live services: login, JWT, lobby, Steam/Discord, ENet-WebRTC, dedicated ENet, RCON, Games cloud MCP, crash analytics. For Blazium Engine 0.8.x, Blazium's own free, open-source, MIT-licensed game engine."
     },
     {
       "name": "blazium-ship",
       "source": "./plugins/blazium-ship",
-      "description": "Export and toolchain: desktop/mobile/web export, GPL retro sidecar, specialty targets, GitHub Actions, CI watch, CLI, Hub, Crash Reporter, ColdStorage. Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)."
+      "description": "Export and toolchain: desktop/mobile/web export, GPL retro sidecar, specialty targets, GitHub Actions, CI watch, CLI, Hub, Crash Reporter, ColdStorage. For Blazium Engine 0.8.x, Blazium's own free, open-source, MIT-licensed game engine."
     },
     {
       "name": "blazium-content",
       "source": "./plugins/blazium-content",
-      "description": "Content intelligence: asset tags, semantic search, SQLite, GOAP, addons, official GDScript templates. Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)."
+      "description": "Content intelligence: asset tags, semantic search, SQLite, GOAP, addons, official GDScript templates. For Blazium Engine 0.8.x, Blazium's own free, open-source, MIT-licensed game engine."
     },
     {
       "name": "blazium-modules",
       "source": "./plugins/blazium-modules",
-      "description": "Extra modules: ENV/INI, CSV, HTTPServer, Socket.IO, streaming, Xbox GDK, multiuser editor, BigNum, GIF. Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)."
+      "description": "Extra modules: ENV/INI, CSV, HTTPServer, Socket.IO, streaming, Xbox GDK, multiuser editor, BigNum, GIF. For Blazium Engine 0.8.x, Blazium's own free, open-source, MIT-licensed game engine."
     },
     {
       "name": "blazium-growth",
       "source": "./plugins/blazium-growth",
-      "description": "Growth adapters: genre wrappers, save/dialogue/feel/a11y craft, Steam/itch/Games publish, JustAMCP performance. Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)."
+      "description": "Growth adapters: genre wrappers, save/dialogue/feel/a11y craft, Steam/itch/Games publish, JustAMCP performance. For Blazium Engine 0.8.x, Blazium's own free, open-source, MIT-licensed game engine."
     },
     {
       "name": "blazium",
       "source": "./plugins/blazium",
-      "description": "Full bundle: router, MCP, Autowork, engine, live-ops, export/toolchain, content-intelligence, extra-module, and growth-adapter skills. Baseline Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)."
+      "description": "Full bundle: router, MCP, Autowork, engine, live-ops, export/toolchain, content-intelligence, extra-module, and growth-adapter skills. For Blazium Engine 0.8.x, Blazium's own free, open-source, MIT-licensed game engine."
     }
   ]
 }

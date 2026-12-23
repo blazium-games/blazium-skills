@@ -16,7 +16,7 @@ metadata:
 
 # Blazium verify
 
-Evidence, not a recap. Baseline: **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**.
+Evidence, not a recap. Baseline: **Blazium 0.8.x (Godot 4.8.x APIs, branch `blazium_4.8`)**.
 
 Restate the claim so it can fail. Pick **one** surface. Capture the same
 command before and after when comparing. Return exactly one verdict:

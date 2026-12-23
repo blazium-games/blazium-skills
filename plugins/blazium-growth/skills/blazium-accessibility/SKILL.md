@@ -15,7 +15,7 @@ metadata:
 # Blazium accessibility
 
 Players must remap, read, and play in their locale. Baseline: **Blazium 0.8.x
-(Godot 4.8.x fork, branch `blazium_4.8`)**. Use `InputMap`, `Theme` font size, and `tr()`.
+(Godot 4.8.x APIs, branch `blazium_4.8`)**. Use `InputMap`, `Theme` font size, and `tr()`.
 
 Do not invent a screen-reader plugin. Do not own the art bible.
 

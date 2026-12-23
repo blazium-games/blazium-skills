@@ -14,7 +14,7 @@ metadata:
 
 # Blazium Discord
 
-Two surfaces. Do not mix them. Baseline: **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**.
+Two surfaces. Do not mix them. Baseline: **Blazium 0.8.x (Godot 4.8.x APIs, branch `blazium_4.8`)**.
 
 **Nightly caveat:** `LoginClient` OAuth helpers are templates +
 https://docs.blazium.app — not C++/xml class docs in the installed editor.

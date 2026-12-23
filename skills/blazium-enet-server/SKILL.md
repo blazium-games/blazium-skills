@@ -9,7 +9,7 @@ description: >
 # Blazium ENet Server
 
 Threaded dedicated-server singletons. Baseline: **Blazium 0.8.x
-(Godot 4.8.x fork, branch `blazium_4.8`)**. RCON → `blazium-rcon`.
+(Godot 4.8.x APIs, branch `blazium_4.8`)**. RCON → `blazium-rcon`.
 
 **Version drift:** inspect `config_version` / `features` in `project.blazium`
 (or `project.godot`). Keep `blazium_4.8`-safe APIs unless the user asks to migrate.

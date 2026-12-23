@@ -14,7 +14,7 @@ metadata:
 
 # Blazium version migration
 
-Baseline: **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**.
+Baseline: **Blazium 0.8.x (Godot 4.8.x APIs, branch `blazium_4.8`)**.
 
 Keep the project's pin unless the user asked to migrate. Godot 3 names
 (`yield`, bare `export` / `onready`, `.instance()`, `KinematicBody2D`,

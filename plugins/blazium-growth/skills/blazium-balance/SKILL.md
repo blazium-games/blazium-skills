@@ -10,7 +10,7 @@ description: >
 # Blazium balance
 
 Numbers in data, not in scattered literals. Baseline: **Blazium 0.8.x
-(Godot 4.8.x fork, branch `blazium_4.8`)**.
+(Godot 4.8.x APIs, branch `blazium_4.8`)**.
 
 `blazium-clicker` owns `BlaziumBigNum` math. `blazium-genre-idle` owns the
 idle loop. This skill owns the table a designer can edit.

@@ -17,7 +17,7 @@ metadata:
 # Blazium project config
 
 Own the project file and `blazium/*` settings. Other infra skills assume
-this is correct. Baseline: **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**.
+this is correct. Baseline: **Blazium 0.8.x (Godot 4.8.x APIs, branch `blazium_4.8`)**.
 
 Prefer **`project.blazium`** (`blazium-cli` hub does). `project.godot` remains
 readable for Godot tools.

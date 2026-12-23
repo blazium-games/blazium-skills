@@ -15,7 +15,7 @@ metadata:
 # Blazium dialogue
 
 A graph of lines, choices, and flags — not a VN director. Baseline:
-**Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**. Store the graph as a `Resource` `.tres`
+**Blazium 0.8.x (Godot 4.8.x APIs, branch `blazium_4.8`)**. Store the graph as a `Resource` `.tres`
 or JSON under `res://`. Every player-facing string is `tr("key")`.
 
 Ink / Yarn are **optional addons** only (`blazium-addons`). Do not require

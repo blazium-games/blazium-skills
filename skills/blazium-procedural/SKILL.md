@@ -8,7 +8,7 @@ description: >
 
 # Blazium procedural
 
-Deterministic content from a seed. Baseline: **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**.
+Deterministic content from a seed. Baseline: **Blazium 0.8.x (Godot 4.8.x APIs, branch `blazium_4.8`)**.
 
 One `RandomNumberGenerator.seed` (or `FastNoiseLite.seed`) must rebuild the
 same layout. Do not call unseeded `randf()` inside generation.

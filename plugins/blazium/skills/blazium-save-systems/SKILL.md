@@ -16,7 +16,7 @@ metadata:
 # Blazium save systems
 
 Local progress that survives quit. Baseline: **Blazium 0.8.x (Godot 4.8.x
-fork)**. Save **data**, not live node paths. Stamp `version` from slot 1.
+APIs)**. Save **data**, not live node paths. Stamp `version` from slot 1.
 `user://` only. Atomic write: temp file, flush, keep `.bak`, then rename.
 
 ## When to use

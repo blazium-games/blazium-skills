@@ -10,7 +10,7 @@ description: >
 # Blazium toolchain
 
 Retro compilers are a **separate GPL binary**. The editor only spawns it.
-Baseline: **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**. Do not vendor GPL sources
+Baseline: **Blazium 0.8.x (Godot 4.8.x APIs, branch `blazium_4.8`)**. Do not vendor GPL sources
 into the engine or this skill pack.
 
 Install the sidecar from npm. Linux and Windows, x64 and ia32. When npm installed the matching optional package, that binary is used.

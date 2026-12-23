@@ -1,5 +1,5 @@
 # Blazium Modules
 
-Extra modules: ENV/INI, CSV, HTTPServer, Socket.IO, streaming, Xbox GDK, multiuser editor, BigNum, GIF. Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`).
+Extra modules: ENV/INI, CSV, HTTPServer, Socket.IO, streaming, Xbox GDK, multiuser editor, BigNum, GIF. For Blazium Engine 0.8.x, Blazium's own free, open-source, MIT-licensed game engine.
 
 Install this pack from the [blazium-skills](https://github.com/blazium-games/blazium-skills) marketplace. The skill files are copied into `skills/` by `scripts/sync-plugin-packs.py`.

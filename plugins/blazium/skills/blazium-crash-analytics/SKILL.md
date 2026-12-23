@@ -8,7 +8,7 @@ description: >
 
 # Blazium crash analytics
 
-Runtime telemetry + crash dumps. Baseline: **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**.
+Runtime telemetry + crash dumps. Baseline: **Blazium 0.8.x (Godot 4.8.x APIs, branch `blazium_4.8`)**.
 
 **Do not disable consent prompts.** Do not implement a custom Breakpad.
 

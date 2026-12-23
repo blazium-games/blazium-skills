@@ -16,7 +16,7 @@ metadata:
 # Blazium Lobby
 
 Session layer after JWT — not transport. Baseline: **Blazium 0.8.x
-(Godot 4.8.x fork, branch `blazium_4.8`)**.
+(Godot 4.8.x APIs, branch `blazium_4.8`)**.
 
 **Nightly caveat:** `LoginClient` / `LobbyClient` / `MasterServerClient` are
 script templates and https://docs.blazium.app — not C++/xml class docs in the installed editor. Copy

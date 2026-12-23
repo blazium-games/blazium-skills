@@ -16,7 +16,7 @@ metadata:
 # Blazium game feel
 
 Short feedback on hit, land, and UI press. Baseline: **Blazium 0.8.x
-(Godot 4.8.x fork, branch `blazium_4.8`)**. Use 4.8.x `Tween`, `AnimationPlayer`,
+(Godot 4.8.x APIs, branch `blazium_4.8`)**. Use 4.8.x `Tween`, `AnimationPlayer`,
 `GPUParticles2D` / `CPUParticles2D`, `Camera2D` offset.
 
 ## When to use

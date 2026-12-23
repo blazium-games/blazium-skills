@@ -2,7 +2,7 @@
 
 Canonical skills live in `skills/<name>/` with `SKILL.md` plus `SPEC.md`.
 Do not invent APIs, CLI verbs, or calls that are not on `blazium_4.8`. Baseline:
-**Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**.
+**Blazium 0.8.x (branch `blazium_4.8`)**.
 
 ## Community
 
