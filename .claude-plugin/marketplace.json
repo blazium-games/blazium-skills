@@ -74,6 +74,7 @@
         "./skills/blazium-steam",
         "./skills/blazium-discord",
         "./skills/blazium-games-mcp",
+        "./skills/blazium-analytics",
         "./skills/blazium-crash-analytics",
         "./skills/blazium-example-analytics-server"
       ]
@@ -228,6 +229,7 @@
         "./skills/blazium-steam",
         "./skills/blazium-discord",
         "./skills/blazium-games-mcp",
+        "./skills/blazium-analytics",
         "./skills/blazium-crash-analytics",
         "./skills/blazium-example-analytics-server",
         "./skills/blazium-export",
