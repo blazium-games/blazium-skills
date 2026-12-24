@@ -112,6 +112,7 @@ Keep the project's pin unless migration is requested. A requested migration load
 | Dedicated ENet singletons | `blazium-enet-server` |
 | Source / BattlEye RCON | `blazium-rcon` |
 | Store / deploy keys / cloud crashes | `blazium-games-mcp` |
+| End-to-end game analytics (`analytics_status`/`find_events`/`watch`, `chauffeur analytics check`/`codegen`, hosted schemas) | `blazium-analytics` |
 | Analytics / CrashReporter / consent | `blazium-crash-analytics` |
 | Crash sidecar binary | `blazium-crash-reporter` |
 | Self-hosted analytics `/v1/events` | `blazium-example-analytics-server` |

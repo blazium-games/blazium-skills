@@ -134,6 +134,13 @@
       "expected": "blazium-prototype",
       "catalog": ["blazium-prototype", "blazium-new-project", "blazium-gdscript"],
       "not": ["blazium-new-project", "blazium-gdscript"]
+    },
+    {
+      "id": "analytics-end-to-end",
+      "prompt": "Use analytics_status, analytics_find_events, analytics_watch, and chauffeur analytics check/codegen to instrument game analytics events and verify them with list_recent_events.",
+      "expected": "blazium-analytics",
+      "catalog": ["blazium-analytics", "blazium-mcp", "blazium-games-mcp", "blazium-crash-analytics"],
+      "not": ["blazium-mcp", "blazium-games-mcp", "blazium-crash-analytics"]
     }
   ]
 }
