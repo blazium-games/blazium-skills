@@ -77,7 +77,7 @@ Hosts that load MCP namespaces lazily (for example via `GetDynamicTools` and
 3. Reserve direct HTTP `:6506/mcp` for hosts without stdio MCP support or when
    a single one-off tool call is needed.
 
-## Supported Coding Agents (11 Hosts) & ACP IDEs
+## Supported coding agents and ACP IDEs
 
 Install rendered skills (`--interface mcp|cli|direct`) and surgical MCP configs
 (comment-preserving JSONC/TOML) using `blazium-cli skill`:
@@ -89,7 +89,8 @@ blazium-cli skill mcp-setup --agent claude --transport stdio --scope project --j
 blazium-cli skill acp-setup --ide zed --agent claude --scope project --json
 ```
 
-Supported coding agents: `claude`, `cursor`, `codex`, `copilot`, `windsurf`,
-`cline`, `roo`, `opencode`, `gemini`, `amp`, `zed`.
+Run `blazium-cli skill list --json` for the agent IDs this CLI version supports
+and the files it writes. The [Engine connectors page](https://blazium.app/connectors)
+has the setup command for each one.
 
 Supported ACP IDEs: `zed`, `jetbrains`, `neovim`, `vscode`, `blazium`.

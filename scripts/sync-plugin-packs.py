@@ -191,6 +191,9 @@ def main() -> int:
             },
         )
         write_pack_docs(pack, name, desc)
+        # Agent Plugins clients look for the icon at this path. The manifest schema has no field for it.
+        (pack / "assets").mkdir(exist_ok=True)
+        shutil.copyfile(ROOT / "assets" / "icon.png", pack / "assets" / "icon.png")
         write_json(
             pack / ".cursor-plugin" / "plugin.json",
             {
