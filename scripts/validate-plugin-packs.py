@@ -89,6 +89,10 @@ def main() -> int:
             if not manifest.is_file():
                 errors.append(f"pack {name} missing {rel_manifest}")
 
+        icon = pack / "assets" / "icon.png"
+        if not icon.is_file() or icon.read_bytes() != (ROOT / "assets" / "icon.png").read_bytes():
+            errors.append(f"pack {name}: missing or stale assets/icon.png (run scripts/sync-plugin-packs.py)")
+
         wanted = [skill_dirname(rel) for rel in plugin.get("skills") or []]
         skills_root = pack / "skills"
         if not skills_root.is_dir():

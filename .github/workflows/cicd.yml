@@ -106,7 +106,7 @@ jobs:
           RELEASE_VERSION="$VER" python3 scripts/sync-plugin-packs.py
           STAGE="blazium-skills-claude-${VER}"
           mkdir -p "${STAGE}"
-          cp -a skills .claude-plugin templates scripts evals README.md LICENSE GETTING-STARTED.md CONTRIBUTING.md SECURITY.md "${STAGE}/"
+          cp -a skills .claude-plugin assets templates scripts evals README.md LICENSE GETTING-STARTED.md CONTRIBUTING.md SECURITY.md "${STAGE}/"
           zip -r "${STAGE}.zip" "${STAGE}"
       - uses: actions/upload-artifact@v7
         with:
@@ -169,7 +169,7 @@ jobs:
           set -euo pipefail
           [[ "$VER" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || exit 1
           RELEASE_VERSION="$VER" python3 scripts/sync-plugin-packs.py
-          (cd plugins/blazium && zip -r "../../blazium-skills-portable-$VER.zip" plugin.json skills README.md LICENSE SECURITY.md)
+          (cd plugins/blazium && zip -r "../../blazium-skills-portable-$VER.zip" plugin.json skills assets README.md LICENSE SECURITY.md)
       - uses: actions/upload-artifact@v7
         with:
           name: portable

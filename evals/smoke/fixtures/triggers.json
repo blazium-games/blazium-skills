@@ -43,7 +43,7 @@
     },
     {
       "id": "games-cloud",
-      "prompt": "Call the Blazium Games cloud MCP at https://mcp.blazium.games/mcp for store pages and deploy keys.",
+      "prompt": "Call the Blazium Games cloud MCP at https://mcp.blazium.games/developer for store pages and deploy keys.",
       "expected": "blazium-games-mcp",
       "not": ["blazium-mcp", "blazium-game-mcp", "blazium-cli-remote"]
     },
