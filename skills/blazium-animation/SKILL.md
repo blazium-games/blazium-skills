@@ -15,7 +15,7 @@ metadata:
 
 # Blazium animation
 
-Baseline: **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**. JustAMCP: `create_animation`,
+Baseline: **Blazium 0.8.x (built on Godot 4.8.x, branch `blazium_4.8`)**. JustAMCP: `create_animation`,
 `set_animation_keyframe`, `add_animation_track`, `configure_sprite_frames`.
 Do not apply non-`blazium_4.8` AnimationMixer APIs.
 

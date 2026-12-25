@@ -14,7 +14,7 @@ metadata:
 
 # Blazium GDScript
 
-Typed `.gd` on **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**. Use APIs that exist on `blazium_4.8`. Inspect `config_version` / `features` in `project.blazium`
+Typed `.gd` on **Blazium 0.8.x (built on Godot 4.8.x, branch `blazium_4.8`)**. Use APIs that exist on `blazium_4.8`. Inspect `config_version` / `features` in `project.blazium`
 (or `project.godot`) before treating the tree as stock Godot.
 
 ## When to use

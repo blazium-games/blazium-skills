@@ -15,7 +15,7 @@
 
 Blazium Skills teaches AI coding assistants how to work with the Blazium engine. A skill is a short, tested guide that an assistant reads before it acts. It covers what to do, which commands and APIs to use, and when to use a different skill instead. With them, **Claude Code, Cursor, Codex and Grok** write GDScript, drive the editor through its MCP server, run Autowork tests, export, and publish using the APIs that actually exist on `blazium_4.8`, instead of guessing from older Godot docs.
 
-There are **114 skills in 7 topic packs**, plus a `blazium` bundle that has them all. A router skill picks the few a task needs, so your assistant doesn't load all of them. Baseline: **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**. MIT licensed.
+There are **114 skills in 7 topic packs**, plus a `blazium` bundle that has them all. A router skill picks the few a task needs, so your assistant doesn't load all of them. Baseline: **Blazium 0.8.x (built on Godot 4.8.x, branch `blazium_4.8`)**. MIT licensed.
 
 <p align="center">
   <img src="media/skills-tour.gif" alt="Validating the packs, running the trigger evals and reading the router skill" width="100%">

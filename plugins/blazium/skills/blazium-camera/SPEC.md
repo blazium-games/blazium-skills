@@ -5,7 +5,7 @@ pack: engine
 
 # blazium-camera
 
-Follow and framing. Engine baseline: **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**. Use APIs that exist on `blazium_4.8`.
+Follow and framing. Engine baseline: **Blazium 0.8.x (built on Godot 4.8.x, branch `blazium_4.8`)**. Use APIs that exist on `blazium_4.8`.
 
 ## Why
 
@@ -34,7 +34,7 @@ Distinct from `blazium-pixel-perfect` (integer snap) and `blazium-game-feel` (pu
 
 ## Limits
 
-Do not invent camera classes. Pin Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`).
+Do not invent camera classes. Pin Blazium 0.8.x (built on Godot 4.8.x, branch `blazium_4.8`).
 
 ## Related skills
 

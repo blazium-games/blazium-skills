@@ -9,7 +9,7 @@ description: >
 # Blazium C#
 
 C# on Blazium is the Godot .NET stack (`blazium/modules/mono/`). Baseline:
-**Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**. MCP coverage is **thinner** than GDScript
+**Blazium 0.8.x (built on Godot 4.8.x, branch `blazium_4.8`)**. MCP coverage is **thinner** than GDScript
 — prefer `script_tools` only when they accept the path; otherwise edit files
 and verify in-editor.
 

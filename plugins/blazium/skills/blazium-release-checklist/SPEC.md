@@ -5,7 +5,7 @@ pack: ship
 
 # blazium-release-checklist
 
-Launch and patch gates. Engine baseline: **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**. Use APIs that exist on `blazium_4.8`.
+Launch and patch gates. Engine baseline: **Blazium 0.8.x (built on Godot 4.8.x, branch `blazium_4.8`)**. Use APIs that exist on `blazium_4.8`.
 
 ## Why
 
@@ -33,7 +33,7 @@ Distinct from `blazium-export`, `blazium-ci-watch`, and `blazium-games-publish`.
 
 ## Limits
 
-Do not invent publish verbs. Pin Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`).
+Do not invent publish verbs. Pin Blazium 0.8.x (built on Godot 4.8.x, branch `blazium_4.8`).
 
 ## Related skills
 

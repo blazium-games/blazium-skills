@@ -10,7 +10,7 @@ description: >
 # Blazium playtest
 
 Session notes that become one regression. Baseline: **Blazium 0.8.x
-(Godot 4.8.x fork, branch `blazium_4.8`)**.
+(built on Godot 4.8.x, branch `blazium_4.8`)**.
 
 Do not invent a second test runner. The assert is Autowork
 (`blazium-autowork`). A pass/fail claim about the product is

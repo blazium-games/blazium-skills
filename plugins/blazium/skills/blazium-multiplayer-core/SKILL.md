@@ -21,7 +21,7 @@ metadata:
 Vanilla ENet + scene replication. **Do not** teach LobbyClient,
 `WebRTCEnetSession`, or `ENetServer` here.
 
-Baseline: **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**. Do not copy Godot 3
+Baseline: **Blazium 0.8.x (built on Godot 4.8.x, branch `blazium_4.8`)**. Do not copy Godot 3
 `rpc_id("name")` strings as the only RPC path. Use APIs that exist on `blazium_4.8`.
 
 JustAMCP: `networking_setup_multiplayer`, `networking_setup_rpc`,

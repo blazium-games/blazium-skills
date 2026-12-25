@@ -5,7 +5,7 @@ pack: growth
 
 # blazium-procedural
 
-Seeded generation. Engine baseline: **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**. Use APIs that exist on `blazium_4.8`.
+Seeded generation. Engine baseline: **Blazium 0.8.x (built on Godot 4.8.x, branch `blazium_4.8`)**. Use APIs that exist on `blazium_4.8`.
 
 ## Why
 
@@ -34,7 +34,7 @@ Distinct from `blazium-tilemap` (authored cells) and `blazium-balance` (designed
 
 ## Limits
 
-Do not invent a noise module. Pin Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`).
+Do not invent a noise module. Pin Blazium 0.8.x (built on Godot 4.8.x, branch `blazium_4.8`).
 
 ## Related skills
 

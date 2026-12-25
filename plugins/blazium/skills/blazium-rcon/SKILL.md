@@ -8,8 +8,8 @@ description: >
 
 # Blazium RCON
 
-Source / BattlEye admin channel. Baseline: **Blazium 0.8.x (Godot 4.8.x
-fork)**.
+Source / BattlEye admin channel. Baseline: **Blazium 0.8.x (built on
+Godot 4.8.x)**.
 
 Module: `blazium/modules/rcon/` — `RCONServer`, `RCONClient`, `RCONPacket`.
 

@@ -9,7 +9,7 @@ description: >
 # Blazium Tiled importer
 
 Tiled → Blazium scenes / parser objects. Baseline: **Blazium 0.8.x
-(Godot 4.8.x fork, branch `blazium_4.8`)**. **Pick one pipeline:** `.tmx` / Tileson here, or
+(built on Godot 4.8.x, branch `blazium_4.8`)**. **Pick one pipeline:** `.tmx` / Tileson here, or
 native `TileMapLayer` paint in `blazium-tilemap`. Do not mix both on the
 same layer blindly.
 

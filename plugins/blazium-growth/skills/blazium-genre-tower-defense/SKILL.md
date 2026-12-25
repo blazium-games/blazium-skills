@@ -15,8 +15,8 @@ metadata:
 
 # Blazium genre: tower defense
 
-Thin adapter — not a TD framework. Baseline: **Blazium 0.8.x (Godot 4.8.x
-fork)**. Inspect `config_version` / `features`; keep `blazium_4.8`-safe APIs unless
+Thin adapter — not a TD framework. Baseline: **Blazium 0.8.x (built on
+Godot 4.8.x)**. Inspect `config_version` / `features`; keep `blazium_4.8`-safe APIs unless
 the user asks to migrate.
 
 Do not fork a studio-clone skill pack. Compose pins; implement one pin per

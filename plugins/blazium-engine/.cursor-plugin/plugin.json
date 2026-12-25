@@ -2,7 +2,7 @@
   "name": "blazium-engine",
   "displayName": "Blazium Engine",
   "version": "0.8.0",
-  "description": "Engine skills: languages, scenes, 2D/physics, presentation, resources, localization, and multiplayer core. Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`).",
+  "description": "Engine skills: languages, scenes, 2D/physics, presentation, resources, localization, and multiplayer core. Blazium 0.8.x (built on Godot 4.8.x, branch `blazium_4.8`).",
   "author": {
     "name": "blazium"
   },

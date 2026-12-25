@@ -13,8 +13,8 @@ metadata:
 
 # Blazium genre: RPG
 
-Thin adapter — not an RPG framework. Baseline: **Blazium 0.8.x (Godot 4.8.x
-fork)**. Inspect `config_version` / `features`; keep `blazium_4.8`-safe APIs unless
+Thin adapter — not an RPG framework. Baseline: **Blazium 0.8.x (built on
+Godot 4.8.x)**. Inspect `config_version` / `features`; keep `blazium_4.8`-safe APIs unless
 the user asks to migrate.
 
 Do not fork a studio-clone skill pack.

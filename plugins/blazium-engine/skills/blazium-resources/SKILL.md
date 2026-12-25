@@ -16,7 +16,7 @@ metadata:
 
 # Blazium resources
 
-`Resource` + `.tres` / `.res`. Baseline: **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**.
+`Resource` + `.tres` / `.res`. Baseline: **Blazium 0.8.x (built on Godot 4.8.x, branch `blazium_4.8`)**.
 JustAMCP: `resource_tools` (`create_resource`, `read_resource_file`,
 `edit_resource_file`).
 
