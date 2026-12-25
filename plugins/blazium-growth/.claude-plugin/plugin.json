@@ -1,0 +1,17 @@
+{
+  "name": "blazium-growth",
+  "version": "0.8.0",
+  "description": "Growth adapters: genre wrappers, save/dialogue/feel/a11y craft, Steam/itch/Games publish, JustAMCP performance. Blazium 0.8.x (built on Godot 4.8.x, branch `blazium_4.8`).",
+  "author": {
+    "name": "blazium"
+  },
+  "homepage": "https://docs.blazium.app",
+  "repository": "https://github.com/blazium-games/blazium-skills",
+  "license": "MIT",
+  "keywords": [
+    "blazium",
+    "godot",
+    "gamedev",
+    "growth"
+  ]
+}
