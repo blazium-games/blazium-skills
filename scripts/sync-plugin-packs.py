@@ -1,4 +1,4 @@
-"""Generate Cursor/Codex plugin folders from .claude-plugin/marketplace.json."""
+"""Generate Claude/Cursor/Codex plugin folders from .claude-plugin/marketplace.json."""
 
 from __future__ import annotations
 
@@ -123,6 +123,8 @@ def write_pack_docs(pack: Path, name: str, desc: str) -> None:
     label = display_name(name)
     (pack / "README.md").write_text(
         f"# {label}\n\n{desc}\n\n"
+        "Ask for the result you want in a Blazium Engine project, and your agent picks the matching skill. "
+        "The pack contains instructions only.\n\n"
         "Install this pack from the "
         f"[blazium-skills]({REPOSITORY}) marketplace. "
         "The skill files are copied into `skills/` by `scripts/sync-plugin-packs.py`.\n",
@@ -174,6 +176,19 @@ def main() -> int:
                 "license": LICENSE_NAME,
                 "keywords": tags,
                 "extensions": {"com.openai": {"interface": interface}},
+            },
+        )
+        write_json(
+            pack / ".claude-plugin" / "plugin.json",
+            {
+                "name": name,
+                "version": VERSION,
+                "description": desc,
+                "author": author,
+                "homepage": HOMEPAGE,
+                "repository": REPOSITORY,
+                "license": LICENSE_NAME,
+                "keywords": tags,
             },
         )
         write_json(

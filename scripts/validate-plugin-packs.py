@@ -82,12 +82,17 @@ def main() -> int:
         pack = PLUGINS / name
         for rel_manifest in (
             "plugin.json",
+            ".claude-plugin/plugin.json",
             ".cursor-plugin/plugin.json",
             ".codex-plugin/plugin.json",
         ):
             manifest = pack / rel_manifest
             if not manifest.is_file():
                 errors.append(f"pack {name} missing {rel_manifest}")
+                continue
+            data = load_json(manifest)
+            if data.get("name") != name or data.get("description") != plugin.get("description"):
+                errors.append(f"pack {name}: stale {rel_manifest} (run scripts/sync-plugin-packs.py)")
 
         icon = pack / "assets" / "icon.png"
         if not icon.is_file() or icon.read_bytes() != (ROOT / "assets" / "icon.png").read_bytes():
