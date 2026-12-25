@@ -9,8 +9,8 @@ description: >
 
 # Blazium example analytics server
 
-Self-hosted Go reference ingest. Baseline: **Blazium 0.8.x (Godot 4.8.x
-fork)**. Not a hosted product. Official cloud reads stay on
+Self-hosted Go reference ingest. Baseline: **Blazium 0.8.x (built on
+Godot 4.8.x)**. Not a hosted product. Official cloud reads stay on
 `blazium-games-mcp`. In-engine `Analytics` APIs stay on
 `blazium-crash-analytics`.
 

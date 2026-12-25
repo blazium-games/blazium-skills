@@ -16,7 +16,7 @@ metadata:
 
 # Blazium input
 
-InputMap is first-class. Baseline: **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**.
+InputMap is first-class. Baseline: **Blazium 0.8.x (built on Godot 4.8.x, branch `blazium_4.8`)**.
 Inspect `config_version` / `features` in `project.blazium` (or
 `project.godot`). Keep `blazium_4.8`-safe `InputEvent*` types unless the user asks
 to migrate.

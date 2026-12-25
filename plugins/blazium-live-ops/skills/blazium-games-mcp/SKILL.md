@@ -8,7 +8,7 @@ description: >
 
 # Blazium Games cloud MCP
 
-Store / ops — **not scene editing**. Baseline: **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**.
+Store / ops — **not scene editing**. Baseline: **Blazium 0.8.x (built on Godot 4.8.x, branch `blazium_4.8`)**.
 
 **Do not conflate with editor JustAMCP.** This is layer 3 only:
 

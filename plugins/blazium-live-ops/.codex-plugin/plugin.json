@@ -1,7 +1,7 @@
 {
   "name": "blazium-live-ops",
   "version": "0.8.0",
-  "description": "Identity and live services: login, JWT, lobby, Steam/Discord, ENet-WebRTC, dedicated ENet, RCON, Games cloud MCP, crash analytics. Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`).",
+  "description": "Identity and live services: login, JWT, lobby, Steam/Discord, ENet-WebRTC, dedicated ENet, RCON, Games cloud MCP, crash analytics. Blazium 0.8.x (built on Godot 4.8.x, branch `blazium_4.8`).",
   "author": {
     "name": "blazium"
   },
@@ -16,8 +16,8 @@
   ],
   "interface": {
     "displayName": "Blazium Live Ops",
-    "shortDescription": "Identity and live services: login, JWT, lobby, Steam/Discord, ENet-WebRTC, dedicated ENet, RCON, Games cloud MCP, crash analytics. Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`).",
-    "longDescription": "Identity and live services: login, JWT, lobby, Steam/Discord, ENet-WebRTC, dedicated ENet, RCON, Games cloud MCP, crash analytics. Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`).",
+    "shortDescription": "Identity and live services: login, JWT, lobby, Steam/Discord, ENet-WebRTC, dedicated ENet, RCON, Games cloud MCP, crash analytics. Blazium 0.8.x (built on Godot 4.8.x, branch `blazium_4.8`).",
+    "longDescription": "Identity and live services: login, JWT, lobby, Steam/Discord, ENet-WebRTC, dedicated ENet, RCON, Games cloud MCP, crash analytics. Blazium 0.8.x (built on Godot 4.8.x, branch `blazium_4.8`).",
     "developerName": "blazium",
     "category": "Developer Tools",
     "capabilities": [
@@ -26,8 +26,8 @@
     ],
     "websiteURL": "https://docs.blazium.app",
     "defaultPrompt": [
-      "Use Blazium Live Ops to work on a Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`) project.",
-      "Identity and live services: login, JWT, lobby, Steam/Discord, ENet-WebRTC, dedicated ENet, RCON, Games cloud MCP, crash analytics. Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)."
+      "Use Blazium Live Ops to work on a Blazium 0.8.x (built on Godot 4.8.x, branch `blazium_4.8`) project.",
+      "Identity and live services: login, JWT, lobby, Steam/Discord, ENet-WebRTC, dedicated ENet, RCON, Games cloud MCP, crash analytics. Blazium 0.8.x (built on Godot 4.8.x, branch `blazium_4.8`)."
     ]
   }
 }

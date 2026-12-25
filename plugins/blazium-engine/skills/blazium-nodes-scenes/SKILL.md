@@ -19,7 +19,7 @@ metadata:
 Compose `.tscn` trees the 4.8.x way. Prefer JustAMCP `scene_tools` /
 `node_tools` (`create_scene`, `add_node`, `instance_scene`, `save_scene`,
 `add_autoload`) over clicking the editor. Baseline: **Blazium 0.8.x
-(Godot 4.8.x fork, branch `blazium_4.8`)**.
+(built on Godot 4.8.x, branch `blazium_4.8`)**.
 
 **Version drift:** inspect `config_version` / `features` in `project.blazium`
 (or `project.godot`). Keep `blazium_4.8`-safe APIs. No nodes outside `blazium_4.8`.

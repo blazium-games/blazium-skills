@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "blazium-content",
   "version": "0.8.0",
-  "description": "Content intelligence: asset tags, semantic search, SQLite, GOAP, addons, official GDScript templates. Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`).",
+  "description": "Content intelligence: asset tags, semantic search, SQLite, GOAP, addons, official GDScript templates. Blazium 0.8.x (built on Godot 4.8.x, branch `blazium_4.8`).",
   "author": {
     "name": "blazium"
   },
@@ -19,8 +19,8 @@
     "com.openai": {
       "interface": {
         "displayName": "Blazium Content",
-        "shortDescription": "Content intelligence: asset tags, semantic search, SQLite, GOAP, addons, official GDScript templates. Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`).",
-        "longDescription": "Content intelligence: asset tags, semantic search, SQLite, GOAP, addons, official GDScript templates. Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`).",
+        "shortDescription": "Content intelligence: asset tags, semantic search, SQLite, GOAP, addons, official GDScript templates. Blazium 0.8.x (built on Godot 4.8.x, branch `blazium_4.8`).",
+        "longDescription": "Content intelligence: asset tags, semantic search, SQLite, GOAP, addons, official GDScript templates. Blazium 0.8.x (built on Godot 4.8.x, branch `blazium_4.8`).",
         "developerName": "blazium",
         "category": "Developer Tools",
         "capabilities": [
@@ -29,8 +29,8 @@
         ],
         "websiteURL": "https://docs.blazium.app",
         "defaultPrompt": [
-          "Use Blazium Content to work on a Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`) project.",
-          "Content intelligence: asset tags, semantic search, SQLite, GOAP, addons, official GDScript templates. Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)."
+          "Use Blazium Content to work on a Blazium 0.8.x (built on Godot 4.8.x, branch `blazium_4.8`) project.",
+          "Content intelligence: asset tags, semantic search, SQLite, GOAP, addons, official GDScript templates. Blazium 0.8.x (built on Godot 4.8.x, branch `blazium_4.8`)."
         ]
       }
     }

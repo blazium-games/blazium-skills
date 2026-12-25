@@ -2,7 +2,7 @@
   "name": "blazium-ship",
   "displayName": "Blazium Ship",
   "version": "0.8.0",
-  "description": "Export and toolchain: desktop/mobile/web export, GPL retro sidecar, specialty targets, GitHub Actions, CI watch, CLI, Hub, Crash Reporter, ColdStorage. Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`).",
+  "description": "Export and toolchain: desktop/mobile/web export, GPL retro sidecar, specialty targets, GitHub Actions, CI watch, CLI, Hub, Crash Reporter, ColdStorage. Blazium 0.8.x (built on Godot 4.8.x, branch `blazium_4.8`).",
   "author": {
     "name": "blazium"
   },

@@ -15,8 +15,8 @@ metadata:
 
 # Blazium pixel-perfect
 
-Use Camera2D + stretch settings. Baseline: **Blazium 0.8.x (Godot 4.8.x
-fork)**. Inspect `config_version` / `features`; keep `blazium_4.8`-safe APIs.
+Use Camera2D + stretch settings. Baseline: **Blazium 0.8.x (built on
+Godot 4.8.x)**. Inspect `config_version` / `features`; keep `blazium_4.8`-safe APIs.
 
 ## When to use
 

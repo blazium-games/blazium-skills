@@ -8,8 +8,8 @@ description: >
 
 # Blazium GOAP
 
-Native planner. Baseline: **Blazium 0.8.x (Godot 4.8.x
-fork)**.
+Native planner. Baseline: **Blazium 0.8.x (built on
+Godot 4.8.x)**.
 
 **Version drift:** inspect `config_version` / `features` in `project.blazium`
 (or `project.godot`). Keep `blazium_4.8`-safe APIs unless the user asks to migrate.

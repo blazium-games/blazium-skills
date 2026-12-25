@@ -17,8 +17,8 @@ metadata:
 # Blazium Autowork
 
 Native GUT-compatible tests. Three invoke paths: unit `--aw-*` / `run_tests.gd`,
-JustAMCP, and `blazium-cli remote autowork`. Baseline: **Blazium 0.8.x (Godot
-4.8.x fork, branch `blazium_4.8`)**.
+JustAMCP, and `blazium-cli remote autowork`. Baseline: **Blazium 0.8.x (built on Godot
+4.8.x, branch `blazium_4.8`)**.
 
 Unit `--aw-*` flags (not `--aw-e2e*`) self-start `run_tests()` without `-s`.
 If both `-s` and unit `--aw-*` are present, `-s` wins. `--aw-*` still skips

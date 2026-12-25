@@ -16,7 +16,7 @@ metadata:
 # Blazium navigation
 
 Use `NavigationRegion2D`/`3D` + `NavigationAgent2D`/`3D`. Baseline:
-**Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)**. JustAMCP: `spatial_bake_navigation`,
+**Blazium 0.8.x (built on Godot 4.8.x, branch `blazium_4.8`)**. JustAMCP: `spatial_bake_navigation`,
 `navigation_set_layers`, `navigation_get_info`.
 
 **Version drift:** inspect `config_version` / `features` in `project.blazium`

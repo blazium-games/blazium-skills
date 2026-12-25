@@ -9,7 +9,7 @@ description: >
 # Blazium physics tuning
 
 How motion feels after collision already works. Baseline: **Blazium 0.8.x
-(Godot 4.8.x fork, branch `blazium_4.8`)**.
+(built on Godot 4.8.x, branch `blazium_4.8`)**.
 
 Layers, masks, and queries stay on `blazium-physics`. This skill only changes
 gravity, `PhysicsMaterial` friction/bounce, and body damping.

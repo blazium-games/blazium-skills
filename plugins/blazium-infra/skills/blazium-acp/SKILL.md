@@ -16,7 +16,7 @@ Operate Blazium projects over the **Agent Client Protocol (ACP)** from external
 ACP IDEs, the native Blazium Editor **Agent** dock (`modules/justaacp`), or
 headless CI runners (`blazium-cli acp run` / `blazium-cli agent`).
 
-Baseline: **Blazium 0.8.x (Godot 4.8.x fork, branch `blazium_4.8`)** and **4.3**.
+Baseline: **Blazium 0.8.x (built on Godot 4.8.x, branch `blazium_4.8`)** and **4.3**.
 
 ## When to use
 

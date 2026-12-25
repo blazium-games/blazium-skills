@@ -21,7 +21,7 @@ metadata:
 
 Instrument a game's analytics, catch misspelled event names locally before a
 build is pushed, watch recorded events before they leave the machine, and prove
-they arrive on Blazium Games. Baseline: **Blazium 0.8.x (Godot 4.8.x fork,
+they arrive on Blazium Games. Baseline: **Blazium 0.8.x (built on Godot 4.8.x,
 branch `blazium_4.8`)**.
 
 This skill deliberately spans **two separate MCP servers** and one local CLI.
