@@ -14,7 +14,7 @@ GitHub Actions matrix for games — not the engine’s SCons `ci_cd`. Baseline:
 **Version drift:** inspect `config_version` / `features` in `project.blazium`
 (or `project.godot`). Keep `blazium_4.8`-safe APIs unless the user asks to migrate.
 
-Actions live under `github_actions/` (published as `blazium-engine/…`):
+Actions live under `github_actions/` (published as `blazium-games/…`):
 
 - `setup-blazium-engine` — `blazium-cli install` (+ optional `--templates`)
 - `setup-blazium-cli` — CLI from `https://cdn.blazium.app/cli/cli.json`
@@ -50,8 +50,8 @@ on a workstation → `blazium-cli`. Engine source CI → do not touch
 ### Setup + Autowork
 
 ```yaml
-- uses: blazium-engine/setup-blazium-cli@master
-- uses: blazium-engine/setup-blazium-engine@master
+- uses: blazium-games/setup-blazium-cli@master
+- uses: blazium-games/setup-blazium-engine@master
   with:
     version: latest-release-0.6
     download_template: "true"
